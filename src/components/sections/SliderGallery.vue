@@ -67,6 +67,8 @@ const setMode = (i) => {
   pos.value = 50
 }
 const stat = (side) => cur.value[side.stat]
+// both sides are SVGs: paths / PSNR under the tag
+const tagStat = (side) => (mode.value.right.stat ? `${stat(side)[0]} paths · ${stat(side)[1].toFixed(2)} dB` : '')
 
 const setFromEvent = (e) => {
   const r = stage.value.getBoundingClientRect()
@@ -130,8 +132,8 @@ const go = (d) => { idx.value = (idx.value + d + shown.value.length) % shown.val
           draggable="false"
           :style="{ clipPath: `inset(0 ${100 - pos}% 0 0)` }"
         />
-        <span class="tag left" :style="{ opacity: pos > 12 ? 1 : 0 }">{{ mode.left.label }}</span>
-        <span class="tag right" :style="{ opacity: pos < 88 ? 1 : 0 }">{{ mode.right.label }}</span>
+        <span class="tag left" :style="{ opacity: pos > 12 ? 1 : 0 }">{{ mode.left.label }}<small v-if="tagStat(mode.left)">{{ tagStat(mode.left) }}</small></span>
+        <span class="tag right" :style="{ opacity: pos < 88 ? 1 : 0 }">{{ mode.right.label }}<small v-if="tagStat(mode.right)">{{ tagStat(mode.right) }}</small></span>
         <div class="divider" :style="{ left: `${pos}%` }">
           <div
             class="knob"
@@ -247,6 +249,14 @@ const go = (d) => { idx.value = (idx.value + d + shown.value.length) % shown.val
   font-weight: 600;
   pointer-events: none;
   transition: opacity 0.15s ease;
+}
+
+.tag small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  opacity: 0.9;
+  font-variant-numeric: tabular-nums;
 }
 
 .tag.left { left: 12px; }

@@ -1,0 +1,658 @@
+<svg viewBox="0 0 683 512" xmlns="http://www.w3.org/2000/svg" version="1.1" width="683" height="512">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_0_fill" x1="278.69" y1="485.82" x2="350.45" y2="31.93">
+      <stop offset="0.0" stop-color="rgb(4, 0, 8)" stop-opacity="0.84" />
+      <stop offset="0.5" stop-color="rgb(155, 137, 107)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(138, 132, 99)" stop-opacity="0.04" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_2_fill" x1="-19.47" y1="261.96" x2="109.5" y2="289.26">
+      <stop offset="0.0" stop-color="rgb(146, 137, 121)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(143, 131, 117)" stop-opacity="0.9" />
+      <stop offset="1.0" stop-color="rgb(111, 102, 93)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_3_fill" x1="83.88" y1="114.05" x2="306.7" y2="18.92">
+      <stop offset="0.0" stop-color="rgb(171, 158, 124)" stop-opacity="0.84" />
+      <stop offset="0.5" stop-color="rgb(219, 198, 159)" stop-opacity="0.8" />
+      <stop offset="1.0" stop-color="rgb(229, 201, 154)" stop-opacity="0.59" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_4_fill" x1="55.21" y1="149.12" x2="154.68" y2="178.34">
+      <stop offset="0.0" stop-color="rgb(201, 184, 151)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(175, 160, 126)" stop-opacity="0.99" />
+      <stop offset="1.0" stop-color="rgb(115, 98, 49)" stop-opacity="0.21" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_6_fill" x1="287.95" y1="81.85" x2="311.42" y2="81.89">
+      <stop offset="0.0" stop-color="rgb(174, 156, 125)" stop-opacity="0.82" />
+      <stop offset="0.5" stop-color="rgb(236, 213, 166)" stop-opacity="0.49" />
+      <stop offset="1.0" stop-color="rgb(35, 17, 0)" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_7_fill" x1="206.97" y1="256.84" x2="237.23" y2="189.4">
+      <stop offset="0.0" stop-color="rgb(182, 171, 142)" stop-opacity="0.34" />
+      <stop offset="0.5" stop-color="rgb(173, 159, 131)" stop-opacity="0.9" />
+      <stop offset="1.0" stop-color="rgb(69, 55, 41)" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_8_fill" x1="248.75" y1="390.94" x2="278.3" y2="331.05">
+      <stop offset="0.0" stop-color="rgb(115, 106, 92)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(132, 119, 100)" stop-opacity="0.92" />
+      <stop offset="1.0" stop-color="rgb(142, 130, 105)" stop-opacity="0.87" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_10_fill" x1="188.34" y1="203.49" x2="214.51" y2="256.42">
+      <stop offset="0.0" stop-color="rgb(172, 156, 122)" stop-opacity="0.83" />
+      <stop offset="0.5" stop-color="rgb(210, 195, 156)" stop-opacity="0.37" />
+      <stop offset="1.0" stop-color="rgb(156, 142, 113)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_11_fill" x1="196.09" y1="277.18" x2="207.5" y2="280.53">
+      <stop offset="0.0" stop-color="rgb(97, 84, 64)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(101, 90, 67)" stop-opacity="0.96" />
+      <stop offset="1.0" stop-color="rgb(67, 55, 35)" stop-opacity="0.44" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_12_fill" x1="197.15" y1="334.4" x2="213.55" y2="337.22">
+      <stop offset="0.0" stop-color="rgb(72, 64, 52)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(43, 38, 36)" stop-opacity="0.69" />
+      <stop offset="1.0" stop-color="rgb(96, 84, 72)" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_13_fill" x1="287.7" y1="414.11" x2="295.51" y2="414.69">
+      <stop offset="0.0" stop-color="rgb(36, 31, 29)" stop-opacity="0.98" />
+      <stop offset="0.5" stop-color="rgb(58, 54, 59)" stop-opacity="0.25" />
+      <stop offset="1.0" stop-color="rgb(41, 32, 29)" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_14_fill" x1="222.18" y1="376.05" x2="232.13" y2="376.07">
+      <stop offset="0.0" stop-color="rgb(16, 13, 14)" stop-opacity="0.92" />
+      <stop offset="0.5" stop-color="rgb(67, 62, 62)" stop-opacity="0.98" />
+      <stop offset="1.0" stop-color="rgb(18, 19, 22)" stop-opacity="0.77" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_15_fill" x1="390.37" y1="272.99" x2="399.5" y2="279.24">
+      <stop offset="0.0" stop-color="rgb(69, 39, 49)" stop-opacity="0.99" />
+      <stop offset="1.0" stop-color="rgb(74, 56, 39)" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_16_fill" x1="303.58" y1="409.02" x2="302.55" y2="414.7">
+      <stop offset="0.0" stop-color="rgb(89, 79, 68)" stop-opacity="0.82" />
+      <stop offset="0.5" stop-color="rgb(18, 12, 6)" stop-opacity="1" />
+      <stop offset="1.0" stop-color="rgb(140, 124, 133)" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_31_fill" x1="449.33" y1="448.99" x2="510.3" y2="256.52">
+      <stop offset="0.0" stop-color="rgb(62, 56, 55)" stop-opacity="0.45" />
+      <stop offset="0.5" stop-color="rgb(0, 0, 33)" stop-opacity="0.26" />
+      <stop offset="1.0" stop-color="rgb(139, 114, 90)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_32_fill" x1="191.66" y1="379.22" x2="178.62" y2="528.56">
+      <stop offset="0.0" stop-color="rgb(35, 33, 38)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(70, 59, 55)" stop-opacity="0.8" />
+      <stop offset="1.0" stop-color="rgb(89, 75, 64)" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_33_fill" x1="307.02" y1="339.63" x2="236.25" y2="247.69">
+      <stop offset="0.0" stop-color="rgb(0, 6, 9)" stop-opacity="0.64" />
+      <stop offset="0.5" stop-color="rgb(133, 121, 96)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(111, 116, 87)" stop-opacity="0.09" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_34_fill" x1="178.66" y1="362.4" x2="188.4" y2="273.56">
+      <stop offset="0.0" stop-color="rgb(115, 105, 88)" stop-opacity="0.87" />
+      <stop offset="0.5" stop-color="rgb(52, 46, 41)" stop-opacity="0.55" />
+      <stop offset="1.0" stop-color="rgb(91, 78, 53)" stop-opacity="0.62" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_37_fill" x1="303.69" y1="135.88" x2="491.3" y2="120.67">
+      <stop offset="0.0" stop-color="rgb(163, 148, 129)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(255, 241, 224)" stop-opacity="0.42" />
+      <stop offset="1.0" stop-color="rgb(222, 209, 192)" stop-opacity="0.73" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_38_fill" x1="20.48" y1="256.37" x2="86.78" y2="254.92">
+      <stop offset="0.0" stop-color="rgb(52, 46, 54)" stop-opacity="0.92" />
+      <stop offset="0.5" stop-color="rgb(176, 165, 141)" stop-opacity="0.11" />
+      <stop offset="1.0" stop-color="rgb(249, 219, 153)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_39_fill" x1="252.51" y1="193.99" x2="351.25" y2="210.56">
+      <stop offset="0.0" stop-color="rgb(191, 177, 140)" stop-opacity="0.5" />
+      <stop offset="0.5" stop-color="rgb(149, 134, 112)" stop-opacity="0.73" />
+      <stop offset="1.0" stop-color="rgb(136, 122, 105)" stop-opacity="0.59" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_41_fill" x1="96.31" y1="204.52" x2="53.15" y2="352.39">
+      <stop offset="0.0" stop-color="rgb(220, 197, 147)" stop-opacity="0.5" />
+      <stop offset="0.5" stop-color="rgb(146, 137, 123)" stop-opacity="0.74" />
+      <stop offset="1.0" stop-color="rgb(98, 94, 75)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_42_fill" x1="177.2" y1="288.04" x2="145.2" y2="363.36">
+      <stop offset="0.0" stop-color="rgb(102, 91, 74)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(116, 101, 82)" stop-opacity="0.46" />
+      <stop offset="1.0" stop-color="rgb(247, 231, 182)" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_43_fill" x1="146.23" y1="308.21" x2="146.66" y2="262.04">
+      <stop offset="0.0" stop-color="rgb(79, 63, 55)" stop-opacity="0.26" />
+      <stop offset="0.5" stop-color="rgb(166, 162, 143)" stop-opacity="0.27" />
+      <stop offset="1.0" stop-color="rgb(39, 27, 20)" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_44_fill" x1="116.25" y1="352.83" x2="114.82" y2="389.51">
+      <stop offset="0.0" stop-color="rgb(52, 45, 43)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(94, 82, 68)" stop-opacity="0.47" />
+      <stop offset="1.0" stop-color="rgb(111, 97, 71)" stop-opacity="0.77" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_45_fill" x1="219.76" y1="263.91" x2="288.99" y2="264.47">
+      <stop offset="0.0" stop-color="rgb(161, 145, 117)" stop-opacity="0.47" />
+      <stop offset="0.5" stop-color="rgb(136, 124, 98)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(168, 150, 124)" stop-opacity="0.68" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_46_fill" x1="149" y1="275.86" x2="146.9" y2="256.74">
+      <stop offset="0.0" stop-color="rgb(110, 97, 85)" stop-opacity="0.96" />
+      <stop offset="0.5" stop-color="rgb(255, 238, 202)" stop-opacity="0.7" />
+      <stop offset="1.0" stop-color="rgb(173, 158, 127)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_47_fill" x1="396.38" y1="307.54" x2="368.52" y2="271.35">
+      <stop offset="0.0" stop-color="rgb(82, 92, 66)" stop-opacity="0.64" />
+      <stop offset="0.5" stop-color="rgb(63, 50, 32)" stop-opacity="0.87" />
+      <stop offset="1.0" stop-color="rgb(236, 204, 182)" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_49_fill" x1="282.71" y1="83.36" x2="307.42" y2="79.19">
+      <stop offset="0.0" stop-color="rgb(147, 131, 105)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(143, 127, 95)" stop-opacity="0.62" />
+      <stop offset="1.0" stop-color="rgb(193, 177, 147)" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_50_fill" x1="225.31" y1="103.27" x2="227.43" y2="113.61">
+      <stop offset="0.0" stop-color="rgb(159, 147, 113)" stop-opacity="0.93" />
+      <stop offset="0.5" stop-color="rgb(167, 151, 118)" stop-opacity="1" />
+      <stop offset="1.0" stop-color="rgb(255, 255, 230)" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_51_fill" x1="241.97" y1="333.84" x2="252.08" y2="281.79">
+      <stop offset="0.0" stop-color="rgb(42, 40, 21)" stop-opacity="0.62" />
+      <stop offset="1.0" stop-color="rgb(68, 71, 43)" stop-opacity="0.56" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_52_fill" x1="228.11" y1="218.79" x2="257.79" y2="247.36">
+      <stop offset="0.0" stop-color="rgb(135, 113, 90)" stop-opacity="0.25" />
+      <stop offset="0.5" stop-color="rgb(133, 119, 92)" stop-opacity="0.55" />
+      <stop offset="1.0" stop-color="rgb(1, 0, 0)" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_53_fill" x1="300.51" y1="284.61" x2="306.23" y2="312.13">
+      <stop offset="0.0" stop-color="rgb(162, 148, 118)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(166, 154, 122)" stop-opacity="0.66" />
+      <stop offset="1.0" stop-color="rgb(24, 15, 0)" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_54_fill" x1="654.82" y1="502.87" x2="653.87" y2="507.8">
+      <stop offset="0.0" stop-color="rgb(58, 56, 57)" stop-opacity="0.69" />
+      <stop offset="0.5" stop-color="rgb(31, 30, 34)" stop-opacity="1" />
+      <stop offset="1.0" stop-color="rgb(41, 38, 44)" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_55_fill" x1="295.39" y1="30.91" x2="297.72" y2="6.96">
+      <stop offset="0.0" stop-color="rgb(147, 132, 105)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(178, 159, 128)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(175, 155, 129)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_58_fill" x1="215.79" y1="194.28" x2="215.81" y2="186.79">
+      <stop offset="0.0" stop-color="rgb(147, 131, 98)" stop-opacity="1" />
+      <stop offset="0.5" stop-color="rgb(255, 250, 216)" stop-opacity="0.13" />
+      <stop offset="1.0" stop-color="rgb(204, 186, 152)" stop-opacity="0.87" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_59_fill" x1="254.28" y1="380.92" x2="251.58" y2="389.04">
+      <stop offset="0.0" stop-color="rgb(70, 59, 51)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(66, 58, 54)" stop-opacity="0.88" />
+      <stop offset="1.0" stop-color="rgb(11, 4, 12)" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_60_fill" x1="339.79" y1="278.1" x2="328.7" y2="307.78">
+      <stop offset="0.0" stop-color="rgb(47, 53, 52)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(255, 234, 178)" stop-opacity="0.64" />
+      <stop offset="1.0" stop-color="rgb(123, 114, 81)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_62_fill" x1="341" y1="405.45" x2="339.98" y2="421.61">
+      <stop offset="0.0" stop-color="rgb(93, 83, 69)" stop-opacity="0.69" />
+      <stop offset="1.0" stop-color="rgb(67, 59, 56)" stop-opacity="0.87" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_63_fill" x1="326.57" y1="277.78" x2="320.83" y2="285.5">
+      <stop offset="0.0" stop-color="rgb(140, 127, 107)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(177, 170, 95)" stop-opacity="0.46" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_64_fill" x1="286.4" y1="46.46" x2="309.26" y2="30.46">
+      <stop offset="0.0" stop-color="rgb(150, 135, 108)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(120, 106, 82)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(212, 200, 163)" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_65_fill" x1="231.03" y1="416.69" x2="233.25" y2="411.83">
+      <stop offset="0.0" stop-color="rgb(74, 66, 60)" stop-opacity="0.87" />
+      <stop offset="1.0" stop-color="rgb(95, 84, 78)" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_66_fill" x1="307.93" y1="379.23" x2="320.99" y2="402.01">
+      <stop offset="0.0" stop-color="rgb(97, 89, 76)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(113, 100, 89)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(0, 0, 15)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_68_fill" x1="181.54" y1="497.62" x2="179.15" y2="508.9">
+      <stop offset="0.0" stop-color="rgb(160, 141, 99)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(186, 156, 111)" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_69_fill" x1="344.62" y1="288.3" x2="351.34" y2="287.98">
+      <stop offset="0.0" stop-color="rgb(163, 153, 137)" stop-opacity="0.66" />
+      <stop offset="0.5" stop-color="rgb(188, 176, 153)" stop-opacity="0.83" />
+      <stop offset="1.0" stop-color="rgb(176, 166, 142)" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_70_fill" x1="319.6" y1="312.1" x2="337.17" y2="322.06">
+      <stop offset="0.0" stop-color="rgb(115, 113, 76)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(97, 76, 85)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_71_fill" x1="136.21" y1="426.59" x2="140.76" y2="419.18">
+      <stop offset="0.0" stop-color="rgb(62, 57, 61)" stop-opacity="0.96" />
+      <stop offset="1.0" stop-color="rgb(92, 81, 71)" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_72_fill" x1="203.97" y1="273.42" x2="204.75" y2="262.9">
+      <stop offset="0.0" stop-color="rgb(68, 60, 39)" stop-opacity="0.38" />
+      <stop offset="0.5" stop-color="rgb(196, 179, 150)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(172, 155, 126)" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_73_fill" x1="227.55" y1="465.24" x2="225.34" y2="469.01">
+      <stop offset="0.0" stop-color="rgb(101, 91, 78)" stop-opacity="0.96" />
+      <stop offset="1.0" stop-color="rgb(88, 76, 73)" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_74_fill" x1="70.08" y1="111.78" x2="69.46" y2="117.71">
+      <stop offset="0.0" stop-color="rgb(237, 241, 197)" stop-opacity="0.5" />
+      <stop offset="0.5" stop-color="rgb(122, 111, 78)" stop-opacity="0.89" />
+      <stop offset="1.0" stop-color="rgb(128, 116, 89)" stop-opacity="0.79" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_75_fill" x1="311.65" y1="289.19" x2="315.06" y2="308.29">
+      <stop offset="0.0" stop-color="rgb(127, 117, 90)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(99, 93, 49)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_76_fill" x1="284.82" y1="271.98" x2="297.13" y2="267.6">
+      <stop offset="0.0" stop-color="rgb(39, 35, 6)" stop-opacity="0.81" />
+      <stop offset="0.5" stop-color="rgb(29, 0, 0)" stop-opacity="0.51" />
+      <stop offset="1.0" stop-color="rgb(158, 132, 90)" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_77_fill" x1="362.5" y1="450.68" x2="363.38" y2="445.13">
+      <stop offset="0.0" stop-color="rgb(28, 25, 24)" stop-opacity="0.98" />
+      <stop offset="1.0" stop-color="rgb(46, 40, 42)" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_78_fill" x1="75.15" y1="210.17" x2="81.36" y2="221.93">
+      <stop offset="0.0" stop-color="rgb(167, 157, 125)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(130, 117, 95)" stop-opacity="0.98" />
+      <stop offset="1.0" stop-color="rgb(147, 135, 116)" stop-opacity="0.74" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_80_fill" x1="9.48" y1="-0.81" x2="8.4" y2="4.76">
+      <stop offset="0.0" stop-color="rgb(40, 33, 40)" stop-opacity="0.86" />
+      <stop offset="0.5" stop-color="rgb(27, 21, 25)" stop-opacity="0.94" />
+      <stop offset="1.0" stop-color="rgb(95, 89, 84)" stop-opacity="0.99" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_127_fill" x1="556.3" y1="366.52" x2="607.96" y2="242.33">
+      <stop offset="0.0" stop-color="rgb(96, 87, 81)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(137, 124, 111)" stop-opacity="0.96" />
+      <stop offset="1.0" stop-color="rgb(255, 250, 234)" stop-opacity="0.48" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_129_fill" x1="247.64" y1="227.22" x2="245.89" y2="196.14">
+      <stop offset="0.0" stop-color="rgb(44, 37, 26)" stop-opacity="0.35" />
+      <stop offset="0.5" stop-color="rgb(118, 95, 59)" stop-opacity="0.12" />
+      <stop offset="1.0" stop-color="rgb(255, 241, 202)" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_130_fill" x1="87.93" y1="157.12" x2="100.54" y2="155.31">
+      <stop offset="0.0" stop-color="rgb(114, 109, 87)" stop-opacity="0.29" />
+      <stop offset="0.5" stop-color="rgb(117, 102, 80)" stop-opacity="0.7" />
+      <stop offset="1.0" stop-color="rgb(246, 221, 188)" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_131_fill" x1="552.27" y1="354.06" x2="520.44" y2="250.37">
+      <stop offset="0.0" stop-color="rgb(155, 142, 128)" stop-opacity="0.83" />
+      <stop offset="1.0" stop-color="rgb(221, 209, 181)" stop-opacity="0.31" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_132_fill" x1="106.2" y1="332.31" x2="61.09" y2="264.11">
+      <stop offset="0.0" stop-color="rgb(52, 44, 40)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(110, 102, 87)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(187, 174, 145)" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_133_fill" x1="108.5" y1="233.81" x2="109.79" y2="252.76">
+      <stop offset="0.0" stop-color="rgb(255, 255, 245)" stop-opacity="0.25" />
+      <stop offset="0.5" stop-color="rgb(157, 145, 116)" stop-opacity="0.78" />
+      <stop offset="1.0" stop-color="rgb(126, 115, 99)" stop-opacity="0.34" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_135_fill" x1="294.36" y1="113.98" x2="332.59" y2="114.61">
+      <stop offset="0.0" stop-color="rgb(61, 36, 0)" stop-opacity="0.0" />
+      <stop offset="0.5" stop-color="rgb(188, 176, 158)" stop-opacity="0.79" />
+      <stop offset="1.0" stop-color="rgb(22, 17, 19)" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_136_fill" x1="598.82" y1="255.77" x2="593.74" y2="278.28">
+      <stop offset="0.0" stop-color="rgb(178, 163, 146)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(111, 98, 84)" stop-opacity="0.17" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_137_fill" x1="568.92" y1="328.13" x2="577.94" y2="306.67">
+      <stop offset="0.0" stop-color="rgb(141, 128, 116)" stop-opacity="0.64" />
+      <stop offset="1.0" stop-color="rgb(162, 148, 132)" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_139_fill" x1="652.65" y1="287.63" x2="679.11" y2="263.72">
+      <stop offset="0.0" stop-color="rgb(187, 176, 155)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(103, 82, 89)" stop-opacity="0.21" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_140_fill" x1="135.72" y1="366.64" x2="140.66" y2="395.76">
+      <stop offset="0.0" stop-color="rgb(194, 186, 174)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(97, 92, 74)" stop-opacity="0.23" />
+      <stop offset="1.0" stop-color="rgb(93, 88, 85)" stop-opacity="0.73" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_141_fill" x1="492.89" y1="266.45" x2="503.93" y2="224.91">
+      <stop offset="0.0" stop-color="rgb(126, 114, 93)" stop-opacity="0.49" />
+      <stop offset="1.0" stop-color="rgb(163, 148, 128)" stop-opacity="0.67" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_142_fill" x1="375.89" y1="57.2" x2="402.35" y2="42.25">
+      <stop offset="0.0" stop-color="rgb(175, 162, 145)" stop-opacity="1" />
+      <stop offset="0.5" stop-color="rgb(182, 169, 152)" stop-opacity="0.8" />
+      <stop offset="1.0" stop-color="rgb(194, 181, 164)" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_144_fill" x1="374.76" y1="293.35" x2="361.33" y2="316.84">
+      <stop offset="0.0" stop-color="rgb(92, 95, 76)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(201, 187, 155)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(80, 70, 55)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_145_fill" x1="381.76" y1="302.18" x2="397.78" y2="309.19">
+      <stop offset="0.0" stop-color="rgb(87, 68, 55)" stop-opacity="0.57" />
+      <stop offset="1.0" stop-color="rgb(49, 38, 38)" stop-opacity="0.59" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_146_fill" x1="431.01" y1="237.39" x2="430.85" y2="256.03">
+      <stop offset="0.0" stop-color="rgb(81, 61, 49)" stop-opacity="0.83" />
+      <stop offset="0.5" stop-color="rgb(49, 39, 41)" stop-opacity="0.51" />
+      <stop offset="1.0" stop-color="rgb(0, 1, 0)" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_147_fill" x1="92.96" y1="354.11" x2="88.99" y2="343.03">
+      <stop offset="0.0" stop-color="rgb(30, 18, 13)" stop-opacity="0.25" />
+      <stop offset="0.5" stop-color="rgb(104, 95, 81)" stop-opacity="0.85" />
+      <stop offset="1.0" stop-color="rgb(153, 147, 127)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_148_fill" x1="331.85" y1="106.06" x2="336.11" y2="106.85">
+      <stop offset="0.0" stop-color="rgb(176, 161, 141)" stop-opacity="0.98" />
+      <stop offset="1.0" stop-color="rgb(176, 161, 140)" stop-opacity="0.97" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_149_fill" x1="276.96" y1="149.67" x2="283.15" y2="149.79">
+      <stop offset="0.0" stop-color="rgb(8, 0, 0)" stop-opacity="0.21" />
+      <stop offset="0.5" stop-color="rgb(172, 157, 128)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(165, 152, 124)" stop-opacity="0.81" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_150_fill" x1="291.07" y1="106.71" x2="305.76" y2="125.48">
+      <stop offset="0.0" stop-color="rgb(171, 153, 127)" stop-opacity="0.45" />
+      <stop offset="0.5" stop-color="rgb(192, 177, 148)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(194, 178, 150)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_151_fill" x1="98.38" y1="224.76" x2="98.96" y2="200.78">
+      <stop offset="0.0" stop-color="rgb(30, 17, 19)" stop-opacity="0.3" />
+      <stop offset="0.5" stop-color="rgb(132, 121, 97)" stop-opacity="0.68" />
+      <stop offset="1.0" stop-color="rgb(131, 119, 92)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_152_fill" x1="362.14" y1="267.7" x2="356.18" y2="288.48">
+      <stop offset="0.0" stop-color="rgb(199, 187, 167)" stop-opacity="0.84" />
+      <stop offset="0.5" stop-color="rgb(203, 189, 153)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(61, 60, 37)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_153_fill" x1="466.78" y1="239.77" x2="457.5" y2="232.73">
+      <stop offset="0.0" stop-color="rgb(142, 126, 110)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(142, 126, 108)" stop-opacity="0.84" />
+      <stop offset="1.0" stop-color="rgb(246, 230, 208)" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_154_fill" x1="378.11" y1="285.13" x2="397.11" y2="263">
+      <stop offset="0.0" stop-color="rgb(75, 67, 49)" stop-opacity="0.8" />
+      <stop offset="0.5" stop-color="rgb(58, 49, 0)" stop-opacity="0.4" />
+      <stop offset="1.0" stop-color="rgb(110, 86, 61)" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_156_fill" x1="244.97" y1="256.21" x2="252.88" y2="256.36">
+      <stop offset="0.0" stop-color="rgb(112, 98, 72)" stop-opacity="0.95" />
+      <stop offset="1.0" stop-color="rgb(124, 117, 96)" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_157_fill" x1="87.86" y1="121.62" x2="88.14" y2="108.82">
+      <stop offset="0.0" stop-color="rgb(100, 93, 78)" stop-opacity="1.0" />
+      <stop offset="0.5" stop-color="rgb(0, 10, 3)" stop-opacity="0.66" />
+      <stop offset="1.0" stop-color="rgb(255, 235, 172)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_158_fill" x1="160.5" y1="269.96" x2="160.73" y2="274.59">
+      <stop offset="0.0" stop-color="rgb(84, 71, 48)" stop-opacity="0.94" />
+      <stop offset="1.0" stop-color="rgb(58, 46, 33)" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_159_fill" x1="369.2" y1="299.33" x2="375.41" y2="277.85">
+      <stop offset="0.0" stop-color="rgb(62, 78, 74)" stop-opacity="0.67" />
+      <stop offset="0.5" stop-color="rgb(38, 87, 13)" stop-opacity="0.43" />
+      <stop offset="1.0" stop-color="rgb(106, 95, 58)" stop-opacity="0.81" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_160_fill" x1="298.05" y1="38.78" x2="297.15" y2="35.68">
+      <stop offset="0.0" stop-color="rgb(130, 116, 88)" stop-opacity="0.78" />
+      <stop offset="0.5" stop-color="rgb(129, 115, 87)" stop-opacity="0.92" />
+      <stop offset="1.0" stop-color="rgb(182, 168, 139)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_161_fill" x1="268.57" y1="94.48" x2="269.01" y2="105.01">
+      <stop offset="0.0" stop-color="rgb(164, 154, 126)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(142, 126, 90)" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_164_fill" x1="379.32" y1="264.05" x2="387.06" y2="268.11">
+      <stop offset="0.0" stop-color="rgb(178, 158, 134)" stop-opacity="0.69" />
+      <stop offset="0.5" stop-color="rgb(168, 152, 116)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(116, 112, 76)" stop-opacity="1.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_167_fill" x1="375.96" y1="278.72" x2="379.65" y2="284.89">
+      <stop offset="0.0" stop-color="rgb(178, 170, 136)" stop-opacity="0.78" />
+      <stop offset="1.0" stop-color="rgb(162, 164, 109)" stop-opacity="0.57" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_215_fill" x1="108.15" y1="236.82" x2="107.59" y2="224.12">
+      <stop offset="0.0" stop-color="rgb(71, 52, 22)" stop-opacity="0.23" />
+      <stop offset="0.5" stop-color="rgb(148, 132, 105)" stop-opacity="0.48" />
+      <stop offset="1.0" stop-color="rgb(255, 248, 214)" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_216_fill" x1="63.26" y1="348.1" x2="119.77" y2="321.39">
+      <stop offset="0.0" stop-color="rgb(128, 118, 106)" stop-opacity="0.81" />
+      <stop offset="0.5" stop-color="rgb(82, 77, 66)" stop-opacity="1.0" />
+      <stop offset="1.0" stop-color="rgb(89, 78, 68)" stop-opacity="0.68" />
+    </linearGradient>
+    <linearGradient gradientUnits="userSpaceOnUse" id="shape_217_fill" x1="545.12" y1="248.45" x2="581.76" y2="236.27">
+      <stop offset="0.0" stop-color="rgb(153, 140, 122)" stop-opacity="0.98" />
+      <stop offset="1.0" stop-color="rgb(163, 149, 132)" stop-opacity="0.99" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M 7.24 7.69 C 3.52 170.33 -0.34 340.64 -1.57 517.62 C 227.33 521.36 454.67 522.01 687.84 522.42 C 685.85 340.67 684.26 170.33 682.64 1.81 C 454.66 5.26 227.33 7.3 7.24 7.69" fill="url(#shape_0_fill)" id="svg_0" data-tag="bathroom" data-level="background" />
+    <path d="M 312.23 -2.21 C 302.75 77.27 310.84 167.64 308.5 261.75 C 314.54 262.11 317.71 266.38 324 271.11 C 358.81 276.84 336.36 265.73 373.1 273.39 C 384.82 244.75 403.27 271.3 410.73 246.38 C 416.22 242.4 422.17 240.05 425.54 236.59 C 437.44 232.41 440.36 247.1 449.98 244.21 C 460.81 233.89 466.35 221.43 480.53 215.6 C 499.76 210.56 525.99 212.4 545.75 209.19 C 558.4 208.8 581.99 211.91 595.78 217.13 C 627.24 224.19 650 249.89 693.35 250.94 C 696.93 168.39 696.19 84.37 693.8 -2.49 C 558.67 -3.25 435.31 -4.23 312.23 -2.21" fill="rgb(167, 152, 134)" opacity="0.93" id="svg_1" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_0" />
+    <path d="M -10.33 -11.14 C -10.84 169.45 -10.61 341.78 -10.37 517.67 C 21.33 517.89 42.67 519.41 66.27 524.18 C 58.74 339.46 59.81 172.22 56.86 -7.28 C 47.6 -13.99 18.1 -8.51 -10.33 -11.14" fill="url(#shape_2_fill)" id="svg_2" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 142.89 -11.61 C 144.12 74.29 147.52 146.75 152.43 220.82 C 175.3 224.83 159.28 237.54 169.12 254.52 C 170.54 256.63 186.94 258.53 185.76 251.26 C 181.06 230.66 187.55 211.54 182.91 188.68 C 203.99 185.8 249.8 179.59 257.15 193.77 C 265.03 193.89 270.84 194.9 277.12 191.89 C 284.39 139.99 286.84 77.01 285.92 -17.66 C 238.4 -9.43 184.84 -13.22 142.89 -11.61" fill="url(#shape_3_fill)" id="svg_3" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_0" />
+    <path d="M 56.24 5.54 C 61.65 123.2 57.24 249.61 63.37 352.31 C 84.07 354.04 104.54 344.97 114.96 343.52 C 130.21 299.94 90.46 310.56 94.07 263.74 C 109.43 258.72 140.65 258.84 163.08 255.77 C 163.48 243.66 162.47 232.49 159.28 223.61 C 155.8 226.44 146.69 225.59 152.23 215.64 C 150.18 149.92 144.7 74.21 144 -10.07 C 114.52 -7.19 74.49 -19.34 56.24 5.54" fill="url(#shape_4_fill)" id="svg_4" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_0" />
+    <path d="M 64.97 356.38 C 62.45 361.62 63.17 392.13 64.12 412.24 C 116.37 399.68 167.82 389.34 222.16 384.79 C 223.51 378.11 226.86 376.34 225.16 365.2 C 209.64 360.8 211.51 361.91 211.36 350.63 C 184.86 363.14 143.87 364.75 117.98 363.21 C 111.58 359.59 118.87 352.53 114.45 345.97 C 97.98 350.16 74.65 356.46 64.97 356.38" fill="rgb(33, 32, 36)" opacity="1.0" id="svg_5" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 285.38 -9.89 C 286.43 89.5 278.84 164.21 275.36 252.06 C 290.87 255.6 283.55 271.24 306.87 261.86 C 304.86 200.61 306 88.32 307.47 -3.28 C 306.26 -9.51 299.04 -6.05 285.38 -9.89" fill="url(#shape_6_fill)" id="svg_6" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 198.14 198.55 C 220.76 216.1 209.78 245.98 214.02 276.78 C 231.66 276.68 254.21 279.75 272.4 290.37 C 267.64 258.05 280.67 255.12 278.59 195.9 C 257.19 196.4 223.03 193.97 198.14 198.55" fill="url(#shape_7_fill)" id="svg_7" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 216.33 315.1 C 207.96 326.3 211.93 344.46 213.46 361.22 C 253.09 368.15 224.07 383.4 253.81 380.75 C 263.65 391.14 292.01 403.67 305.16 405.92 C 314.59 390.49 307.47 379.73 304.07 362.22 C 297.16 355.1 293.32 364.17 282.2 359.94 C 278.1 346.63 273.36 332.52 264.42 324.48 C 248.42 331.74 226.09 314.87 216.33 315.1" fill="url(#shape_8_fill)" id="svg_8" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 252.19 477.41 C 217.13 491.27 179.75 499.22 136.23 513.85 C 188 520.55 258.82 537.33 279.89 506.66 C 268.97 494.61 262.97 478.26 252.19 477.41" fill="rgb(131, 111, 88)" opacity="0.91" id="svg_9" data-tag="semantic_level_3" data-level="object" data-parent-id="svg_0" />
+    <path d="M 183.05 188.32 C 185.49 207.29 182.62 237.12 186.24 254.74 C 190.31 255.62 203.19 258.63 212.88 256.43 C 212.72 215.8 215.34 224.86 204.98 203.5 C 203.37 188.87 262.37 204.37 252.17 188.94 C 233.74 181.77 208.15 187.35 183.05 188.32" fill="url(#shape_10_fill)" id="svg_10" data-parent-id="svg_0" />
+    <path d="M 197.76 259.54 C 198.48 263.24 187.15 277.02 194.06 288.22 C 202.24 288.37 204.45 281.76 209.45 280.65 C 214.8 272.94 210.75 261.01 212.7 259.31 C 209.87 259.38 198.11 258.66 197.76 259.54" fill="url(#shape_11_fill)" id="svg_11" data-parent-id="svg_0" />
+    <path d="M 212.24 318.1 C 193.82 323.53 198.45 321.19 199.36 346.87 C 198.99 350.35 201.81 349.81 212.79 351.49 C 211.48 345.4 211.74 325.68 212.24 318.1" fill="url(#shape_12_fill)" id="svg_12" data-parent-id="svg_0" />
+    <path d="M 288.05 401.31 C 288.49 408.53 288.11 434.34 289.42 430.34 C 300.87 421.59 306.33 401.64 288.05 401.31" fill="url(#shape_13_fill)" id="svg_13" data-parent-id="svg_0" />
+    <path d="M 223.95 366.27 C 229.3 370.99 216.26 387.27 228.71 385.17 C 234.29 389.1 238.22 359.92 223.95 366.27" fill="url(#shape_14_fill)" id="svg_14" data-parent-id="svg_0" />
+    <path d="M 399.45 259 C 400.46 273.04 388.02 288.05 380.45 305.83 C 390.14 288.52 408.63 269.07 404.01 261.97 C 399.81 262.25 397.66 262.42 399.45 259" fill="url(#shape_15_fill)" id="svg_15" data-parent-id="svg_0" />
+    <path d="M 298.19 425.9 C 302.03 413.29 307.02 405.21 307.99 405.15 C 292.63 399.23 300.55 408.67 298.19 425.9" fill="url(#shape_16_fill)" id="svg_16" data-parent-id="svg_0" />
+    <path d="M 376.26 263.53 Q 380.64 278.82 354.1 268.58 Q 371.83 272.79 378.35 286.23 Q 392.69 270.29 376.26 263.53" fill="rgb(194, 178, 157)" opacity="1.0" id="svg_17" data-parent-id="svg_0" />
+    <path d="M 381.2 261.1 Q 420.39 270.22 416.75 251.29 Q 394.61 258.44 381.2 261.1" fill="rgb(204, 184, 163)" opacity="0.95" id="svg_18" data-parent-id="svg_0" />
+    <path d="M 213.67 281.11 Q 212.79 277.35 203.42 286.36 Q 243.26 293.2 213.67 281.11" fill="rgb(166, 151, 118)" opacity="0.96" id="svg_19" data-parent-id="svg_0" />
+    <path d="M 251.14 186.23 Q 256.35 197.45 245.91 198.23 Q 269.13 198 282.22 198.61 Q 267.72 175.14 251.14 186.23" fill="rgb(208, 191, 155)" opacity="1.0" id="svg_20" data-parent-id="svg_0" />
+    <path d="M 301.86 -5.64 Q 313.37 -1.38 312.73 1.94 Q 318.64 17.78 303.35 43.29 Q 300.87 10.2 301.86 -5.64" fill="rgb(168, 152, 127)" opacity="1.0" id="svg_21" data-parent-id="svg_0" />
+    <path d="M 347.14 273.92 Q 346.5 276.43 345.76 278.1 Q 334.75 287.34 336.58 277.09 Q 338.07 276.66 347.14 273.92" fill="rgb(168, 153, 136)" opacity="0.97" id="svg_22" data-parent-id="svg_0" />
+    <path d="M 57.1 20.36 Q 61.74 6.3 60.95 -4.22 Q 54.86 -8.88 57.1 20.36" fill="rgb(197, 179, 154)" opacity="1" id="svg_23" data-parent-id="svg_0" />
+    <path d="M 190.43 287.81 Q 217.24 292.23 212.04 297.42 Q 203.34 308.28 197.53 306.65 Q 195.73 297.01 190.43 287.81" fill="rgb(99, 89, 69)" opacity="0.97" id="svg_24" data-parent-id="svg_0" />
+    <path d="M 638.5 401.07 Q 647.63 405.27 652.46 408.54 Q 651.96 413.06 655.73 409.12 Q 650.13 398.8 638.5 401.07" fill="rgb(51, 41, 40)" opacity="0.96" id="svg_25" data-parent-id="svg_0" />
+    <path d="M 192.25 257.25 Q 200.37 258.67 201.34 260.89 Q 208.3 263.71 212.51 258.12 Q 204.38 258.23 192.25 257.25" fill="rgb(81, 68, 41)" opacity="0.95" id="svg_26" data-parent-id="svg_0" />
+    <path d="M 196.79 323.79 Q 200.77 324.06 201.86 321.74 Q 209.19 322.52 213.19 315.61 Q 203.69 313.2 196.79 323.79" fill="rgb(81, 75, 60)" opacity="0.78" id="svg_27" data-parent-id="svg_0" />
+    <path d="M 407.02 245.95 Q 414.22 245.85 426.06 251.11 Q 413.32 250.38 411.73 248.38 Q 418.6 250.56 407.02 245.95" fill="rgb(89, 72, 56)" opacity="0.99" id="svg_28" data-parent-id="svg_0" />
+    <path d="M 411.54 247.5 Q 411.98 245.33 408.5 249.1 Q 415.62 248.07 409.14 251.33 Q 406.81 251.58 411.54 247.5" fill="rgb(218, 200, 187)" opacity="0.82" id="svg_29" data-parent-id="svg_0" />
+    <path d="M 278.46 502.82 Q 280.77 503.66 281.36 504.04 Q 278.83 508.91 275.97 510.68 Q 277.91 506.5 278.46 502.82" fill="rgb(76, 68, 60)" opacity="1.0" id="svg_30" data-parent-id="svg_0" />
+    <path d="M 490.54 216.94 C 457.8 229.18 473.4 227.62 464.58 242.99 C 450.61 258.09 483.92 244.43 459.12 261.16 C 471.6 258.95 467.67 261.31 479.03 261.48 C 484.7 250.26 470.19 260.87 475.23 251.15 C 492.26 244.42 473.21 271.73 491.01 259.3 C 493.76 252.48 479.94 258.61 486.52 251.01 C 502.3 264.81 512.4 276.22 519.41 274.27 C 502.52 286.08 521.08 280.39 524.14 286.91 C 518.96 288.46 508.56 286.74 497.39 289.33 C 501.08 297.23 521.48 290.39 527.03 297.14 C 505.06 300.8 505.08 294.73 501.32 303.63 C 495.68 310.79 520.15 330.39 523.94 325.45 C 553.32 338.22 585.73 392.55 637.01 396.98 C 624.23 409.4 604.07 386.92 584.61 381.38 C 526.91 334.5 488.29 290.04 438.23 244.3 C 437.01 238.17 425.14 235.75 423 241 C 366.53 318.33 317.55 408.18 256.3 466.9 C 261.99 492.47 285.04 497.82 280.98 511.23 C 404.9 510.07 512.04 508.47 634.23 510.37 C 639.3 504.88 654.79 514.96 643.77 501.87 C 638.42 505.64 619.42 493.34 601.51 490.45 C 627.06 490.02 642.22 501.32 696.26 498.64 C 696.19 465.08 694.16 425.99 688.93 378.61 C 669.82 392.04 658.23 404.39 645.83 416.46 C 647.45 410.47 657.05 405.08 636.6 400.65 C 635.07 397.51 644.2 402.66 659.43 399.13 C 660.08 392.44 674.49 384.13 691.12 370.76 C 692.51 332.74 692.55 293.41 687.18 251.1 C 635.32 249.2 622.82 213.17 547.56 210.92 C 546.37 211.47 502.78 213.94 490.54 216.94" fill="url(#shape_31_fill)" id="svg_31" data-tag="bed couch" data-level="object" data-parent-id="svg_0" />
+    <path d="M 216.38 382 C 166.07 390.98 116.01 399.23 64.08 409.95 C 65.4 434.01 64.77 481.17 66.79 511.96 C 85.58 511.99 116.72 511.92 141.32 512.26 C 177.89 501.87 216.1 490.53 254.93 478.71 C 251.38 461.81 274.44 440.42 286.88 428.12 C 291.22 408.72 286.71 410.52 288.14 402 C 256.59 385.97 237.2 378.2 212.64 386.83 C 225.5 383.72 218.23 384.42 216.38 382" fill="url(#shape_32_fill)" id="svg_32" data-tag="floor" data-level="object" data-parent-id="svg_0" />
+    <path d="M 272.93 295.36 C 253.48 281.73 240.93 274.94 211.94 279.49 C 223.87 305.1 183.11 297.87 201.66 319.73 C 216.12 303.79 244.51 334.08 260.69 322.61 C 276.5 331.48 259.4 334.24 280.08 337.25 C 267.01 352.7 293.21 339.7 279.2 354.92 C 294.84 361.69 284.26 360.79 300.19 356.58 C 306.18 364.28 311.19 378.75 319.89 390.66 C 351.63 347.52 380.94 309.93 401.64 263.46 C 402.27 262.37 381.71 260.94 386.45 262.2 C 375.18 260.78 384.13 273.09 378.69 278.81 C 367.11 276.21 361.12 271.42 349.93 273.27 C 338.67 282.64 355.16 285.14 350.13 289.29 C 318.91 267.63 291.55 272.92 271.49 252.29 C 264.55 269.33 278.22 277.43 272.93 295.36" fill="url(#shape_33_fill)" id="svg_33" data-tag="flower" data-level="object" data-parent-id="svg_0" />
+    <path d="M 95.78 264.1 C 91.79 269.82 96.4 285.57 99.9 291.7 C 106.18 304.48 113.77 302.45 118.68 308.56 C 119.66 326.37 117.7 344.24 114.6 360.91 C 140.49 367.05 174.72 358.43 200.09 354.37 C 196.57 338.3 204.56 316.15 189.81 312.05 C 208.03 300.06 180.08 295.14 199.57 257.28 C 168.33 255.09 120.8 259.92 95.78 264.1" fill="url(#shape_34_fill)" id="svg_34" data-tag="toilet bowl" data-level="object" data-parent-id="svg_0" />
+    <path d="M 488.47 -13.84 C 486.03 70.38 481.79 149.4 480.75 215.31 C 511.01 211.63 558.04 207.57 564.83 210.44 C 622.98 216.46 643.32 246.46 684.7 249.28 C 692.04 165.67 691.22 83.33 690.37 -10.21 C 617.58 -8.98 551.31 -10.34 488.47 -13.84" fill="rgb(192, 189, 175)" opacity="0.1" id="svg_35" data-parent-id="svg_1" />
+    <path d="M 428.02 234.75 C 372.25 315.09 318.69 406.65 256.56 465.01 C 255.83 482.6 274.78 494.95 279.96 503.22 C 299.44 469.63 315.1 434.04 329.94 405.87 C 411.6 428.53 482.04 466.1 562.86 485.22 C 588.78 454.16 622.35 430.33 652.45 409.04 C 630.68 393.75 599.52 392.81 583.81 375.55 C 525.58 335.08 480.61 276.8 428.02 234.75" fill="rgb(0, 4, 12)" opacity="0.57" id="svg_36" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_31" />
+    <path d="M 341.01 -7.2 C 338.76 86.75 337.25 189.87 335.61 277.08 C 361.83 271.82 338.09 266.92 376.64 273.97 C 374.16 256.3 396.17 258.54 408.2 258.46 C 408.52 237.82 415.9 248.92 424.13 238.33 C 435.37 233.37 440.08 244.55 447.55 249.12 C 459.15 237.52 465.93 219.99 480.57 217.36 C 481.87 146 486.69 66.85 488.48 -13.49 C 435.41 -9.77 381.67 -13.22 341.01 -7.2" fill="url(#shape_37_fill)" id="svg_37" data-parent-id="svg_1" />
+    <path d="M 25.26 -10.87 C 28.35 163.77 34.7 336.89 36.33 510.04 C 36.46 510.91 59.02 512.6 66.75 510.54 C 61.99 345.52 58.15 172.68 58.34 -5.08 C 58.68 -12.55 39.41 -7.66 25.26 -10.87" fill="url(#shape_38_fill)" id="svg_38" data-parent-id="svg_2" />
+    <path d="M 307.92 -2.31 C 310.28 22.34 299.71 55.17 306.84 114.27 C 308.89 105.69 304.26 107.88 304.15 128.81 C 309.46 129.57 290.71 125.41 277.59 129.74 C 274.52 167.55 281.58 218.62 274.4 251.16 C 283.76 265.31 286.46 256.56 300.26 271.2 C 321.85 254.52 309.94 280.08 333.81 275.58 C 337.19 186.16 335.4 96.24 338.93 7.52 C 335.64 -14.03 320.57 -8.35 307.92 -2.31" fill="url(#shape_39_fill)" id="svg_39" data-parent-id="svg_1" />
+    <path d="M 110.02 -9.85 C 109.04 71.42 110.22 147.68 105.51 221.1 C 104.81 237.49 131.69 225.07 149.54 227.96 C 149.52 152.51 144.62 71.75 143.28 -4.71 C 132 -0.47 121 -1.21 110.02 -9.85" fill="rgb(255, 239, 212)" opacity="0.46" id="svg_40" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_4" />
+    <path d="M 58.97 228.32 C 57.11 262.84 61.92 319.63 62.94 357.71 C 83.28 351.38 101.47 348.75 116.45 343.75 C 118.93 333.23 119.34 326.2 118.58 312.29 C 105.26 299.35 93.35 292.42 95.98 266.5 C 106.77 257.85 141.46 261.89 162.67 256.39 C 159.98 247.14 164.34 229.06 159.04 222.06 C 125.63 235.49 81.23 222.35 58.97 228.32" fill="url(#shape_41_fill)" id="svg_41" data-tag="semantic_level_2" data-level="object" data-parent-id="svg_4" />
+    <path d="M 159.61 315.33 C 147.38 317.17 135.07 314.88 120.77 311.5 C 119.93 324.9 119.28 343.15 114.35 364.12 C 140.66 364.81 174.47 358.61 198.25 355.12 C 200.42 301.89 188.21 322.03 195.94 300.52 C 178.22 286.52 187.56 315.35 159.61 315.33" fill="url(#shape_42_fill)" id="svg_42" data-parent-id="svg_34" />
+    <path d="M 94.54 273.53 C 97.84 302.63 112.87 299.92 120.87 310.22 C 125.65 313.22 139.39 313.34 147.58 315.04 C 156.38 313.35 167.81 315.29 176.45 307.82 C 183.37 294.27 191.48 286.74 190.54 269.64 C 157.8 274.49 119.82 275.12 94.54 273.53" fill="url(#shape_43_fill)" id="svg_43" data-parent-id="svg_34" />
+    <path d="M 63.06 356.84 C 63.3 358.76 62.72 381.59 63.22 387.18 C 110.21 377.85 163.97 370.93 213 361.35 C 206.86 354.77 218.9 352.52 202.9 349.52 C 199.01 358.88 167.53 359.41 142.32 362.55 C 137.5 362.17 125.17 364.79 114.97 360.09 C 111.01 360.18 120.71 348.49 114.52 345.07 C 98 349.74 79.13 353.99 63.06 356.84" fill="url(#shape_44_fill)" id="svg_44" data-parent-id="svg_5" />
+    <path d="M 215.1 234.1 C 216.07 250.44 211.42 266.74 213.68 277.39 C 233.82 277.42 257.25 281.43 274.39 294.71 C 272.33 233.17 264.31 269.5 280.65 240.35 C 264.64 233.01 232.76 237.14 215.1 234.1" fill="url(#shape_45_fill)" id="svg_45" data-parent-id="svg_7" />
+    <path d="M 137.11 258.55 C 125.15 262.5 87.52 257.81 95.49 273.73 C 120.71 274.96 179.43 278.61 205.1 264.96 C 194.29 250.07 154.67 260.07 137.11 258.55" fill="url(#shape_46_fill)" id="svg_46" data-parent-id="svg_34" />
+    <path d="M 381.53 263.87 C 378.83 263.54 384.42 267.42 378.05 279.19 C 372.51 273.54 348.62 267.18 346.55 274.94 C 342.31 285.25 357.04 274.89 349.77 302.81 C 353.52 307 360 312.85 368.87 319.23 C 379.39 318.96 383.28 294.12 392.17 273.86 C 394.16 276.67 403.44 268.82 401.03 259.6 C 386.11 266.49 395.93 255.4 381.53 263.87" fill="url(#shape_47_fill)" id="svg_47" data-parent-id="svg_33" />
+    <path d="M 275.45 283.06 C 273.86 308.98 292 310.09 281.16 327.45 C 296.02 333.01 307.69 338.56 310.03 336.63 C 326.38 321.42 312.88 318.13 305 289.5 C 306.09 327.17 304.71 291.08 291.8 313.97 C 277.65 307.11 286.3 300.33 298.74 294.88 C 280.26 297.44 286.71 286.9 283.33 297.98 C 272.65 295.08 294.68 294.39 275.45 283.06" fill="rgb(36, 36, 31)" opacity="0.83" id="svg_48" data-parent-id="svg_33" />
+    <path d="M 288.3 57.57 C 285.62 80.66 289.56 105.65 288.31 127.72 C 290.16 126.66 308.79 127.19 303.54 127.49 C 306.06 104.35 302.78 73.4 304.54 56.22 C 301.97 56.21 295.72 55.34 288.3 57.57" fill="url(#shape_49_fill)" id="svg_49" data-parent-id="svg_6" />
+    <path d="M 138.11 118.68 C 187.19 117.28 267.96 110.64 297.95 89.43 C 242.07 97.81 189.11 111.65 138.11 118.68" fill="url(#shape_50_fill)" id="svg_50" data-parent-id="svg_3" />
+    <path d="M 245.98 285.89 C 249.92 306.25 267.81 295.76 251.36 300.14 C 247.23 290.17 238.36 295.24 220.29 296.6 C 213.94 299.49 196.4 314 195.44 322.77 C 206.27 318.15 215.64 306.59 220.32 296.42 C 222.93 299.34 240.31 299.39 254.27 305.31 C 243.45 307.33 231.89 314.07 224.44 322.96 C 239.68 310.05 249.9 308.2 261.94 306.33 C 263.96 308.59 242.49 314.37 238.82 325.59 C 242.4 319.27 250.22 317.01 256.57 314.16 C 284.18 309.54 260.19 332.53 284.05 320.3 C 238.83 256.61 278.9 320 245.98 285.89" fill="url(#shape_51_fill)" id="svg_51" data-parent-id="svg_33" />
+    <path d="M 212.69 211.69 C 214.58 225.89 212.46 231.22 216.48 236.7 C 236.1 237.23 260.33 232.27 278.06 240.21 C 276.21 234.14 279.71 220.81 273.1 223.38 C 268.5 229.63 260.02 228.35 256.18 230.65 C 241.32 231.67 219.81 214.28 212.69 211.69" fill="url(#shape_52_fill)" id="svg_52" data-parent-id="svg_7" />
+    <path d="M 288.96 278.79 C 279.15 305.7 306.71 285.62 286.89 303.77 C 283.06 304.78 284.77 310.29 289.85 312.6 C 296.37 307.29 315.1 292.7 314.85 272.82 C 295.58 267.44 296.62 277.71 288.96 278.79" fill="url(#shape_53_fill)" id="svg_53" data-parent-id="svg_33" />
+    <path d="M 622.25 505.5 C 640.29 510.47 663.84 512.81 689.41 512.64 C 687.69 507.33 686.87 503.67 692.91 500.11 C 663.86 502.8 625.3 489.9 622.25 505.5" fill="url(#shape_54_fill)" id="svg_54" data-parent-id="svg_31" />
+    <path d="M 289.93 -5.52 C 286.88 3.62 287.84 27.25 287.64 39.88 C 284.37 40.16 299.05 39.99 302.61 37.71 C 306.74 29.65 304.29 13.52 305.78 -8.83 C 298.95 -2.87 293.12 -4.17 289.93 -5.52" fill="url(#shape_55_fill)" id="svg_55" data-parent-id="svg_6" />
+    <path d="M 60.67 446.27 C 66.12 456.49 78.01 458.44 86.76 467.93 C 78.13 469.99 68.31 471.45 59.76 475.59 C 71.53 475.57 80.87 470.98 89.99 469.45 C 105.82 481.45 121.63 490.72 136.52 502.99 C 126.63 505.31 117.36 508.61 104.93 512.11 C 124.11 513.73 138.08 496.72 147.61 511.09 C 155.45 508.3 144.82 506.11 142.51 503.4 C 152.96 499.82 163.55 498.42 184.19 489.59 C 158.27 495.86 149.26 499.38 141.25 501.81 C 124.4 492.46 110.56 479.27 93.65 469.22 C 100.27 465.22 109.48 466.32 136.05 457.07 C 107.81 461.51 99.74 466.08 90.51 466.77 C 81.57 461.32 72.1 452.63 60.67 446.27" fill="rgb(118, 108, 96)" opacity="0.56" id="svg_56" data-parent-id="svg_32" />
+    <path d="M 267.2 337.75 C 276.37 342.7 280.85 347.91 279.57 360.62 C 295.45 359.93 292.57 352.58 298.21 350.73 C 307.54 329.69 252.58 354.34 284.42 340.96 C 296.93 339.54 284.99 333.18 283.33 327.72 C 278.69 326.69 270 334.8 267.2 337.75" fill="rgb(137, 126, 105)" opacity="0.94" id="svg_57" data-parent-id="svg_33" />
+    <path d="M 179.82 193.76 C 188.58 196.85 230.77 195.35 255.99 195.5 C 241.74 189.98 196.48 185.73 179.82 193.76" fill="url(#shape_58_fill)" id="svg_58" data-parent-id="svg_10" />
+    <path d="M 232.39 367.44 C 232.71 371.09 231.75 380.09 233.85 382.6 C 245.51 384.2 261.42 391.73 275.59 394.76 C 272.37 386.4 277.7 380.67 272.46 379.45 C 259.21 375.83 246.98 370.27 232.39 367.44" fill="url(#shape_59_fill)" id="svg_59" data-parent-id="svg_8" />
+    <path d="M 320.31 295.44 C 319.76 299.49 324.31 310.11 330.01 310.68 C 336.87 306.39 344.55 307.12 348.52 302.1 C 348.99 296 339.52 288.78 341.3 283.96 C 325.61 292.35 326.94 284.73 320.31 295.44" fill="url(#shape_60_fill)" id="svg_60" data-parent-id="svg_33" />
+    <path d="M 304.58 362.15 C 308.83 372.36 314.12 380.76 317.2 391.08 C 326.54 387.99 328.4 374.4 334.7 368.23 C 327.44 363.06 316.54 367.17 304.58 362.15" fill="rgb(48, 47, 41)" opacity="0.98" id="svg_61" data-parent-id="svg_33" />
+    <path d="M 323.25 417.27 C 332.3 423.23 348.13 418.96 362.79 418.4 C 353.23 410.94 344.63 408.24 337.92 405.43 C 326.93 404.19 327.32 406.79 323.25 417.27" fill="url(#shape_62_fill)" id="svg_62" data-parent-id="svg_31" />
+    <path d="M 313.53 281.1 C 311.08 288.49 310.97 288.66 316.67 289.66 C 333.03 293.14 327.49 280.63 342.28 284.27 C 337.29 280.41 326.76 275.44 325.28 282.5 C 325.63 276.84 340.81 258.91 316.83 222.16 C 312.61 267.21 316.36 277.61 313.53 281.1" fill="url(#shape_63_fill)" id="svg_63" data-parent-id="svg_33" />
+    <path d="M 289.14 39.68 C 284.96 45.01 288.54 53.73 288.61 61.47 C 288.55 58.01 303.77 54.79 304.18 58.32 C 304.32 45.24 304.78 35.5 307.17 26.63 C 304.16 43.59 292.16 38.85 289.14 39.68" fill="url(#shape_64_fill)" id="svg_64" data-parent-id="svg_6" />
+    <path d="M 179.25 391.74 C 179.48 393.12 180.58 393.51 180.73 394.29 C 212.68 407.5 245.51 422.17 284.74 434.44 C 246.2 418.46 212.39 404.98 179.25 391.74" fill="url(#shape_65_fill)" id="svg_65" data-parent-id="svg_32" />
+    <path d="M 303.37 360.75 C 304.54 375.64 304.37 388.03 309.23 406.44 C 312.22 399.84 318.75 394.92 317.54 390.24 C 313.84 380.27 309.13 371.55 303.37 360.75" fill="url(#shape_66_fill)" id="svg_66" data-parent-id="svg_8" />
+    <path d="M 281.34 263.66 C 275.25 268.4 280.6 269.19 269.16 276.2 C 278.95 276.85 278.68 284.76 287.28 287.61 C 279.99 275.69 299.95 260.25 279.59 274.24 C 279.22 265.56 287.87 264.13 281.34 263.66" fill="rgb(54, 31, 30)" opacity="0.71" id="svg_67" data-parent-id="svg_33" />
+    <path d="M 231.99 488.13 C 193.07 497.97 169.51 504.92 137.76 515.22 C 166.62 511.21 195.09 500.26 231.99 488.13" fill="url(#shape_68_fill)" id="svg_68" data-parent-id="svg_9" />
+    <path d="M 336.61 282.11 C 349.73 284.66 346.06 307.53 351.2 298.13 C 353.47 284.69 350.07 273.86 336.61 282.11" fill="url(#shape_69_fill)" id="svg_69" data-parent-id="svg_33" />
+    <path d="M 318.38 310.78 C 319.39 318.82 332.07 320.81 323.33 328.97 C 343.96 319.49 313.02 318.94 337.88 307.06 C 331.13 308.28 322.45 306.72 318.38 310.78" fill="url(#shape_70_fill)" id="svg_70" data-parent-id="svg_33" />
+    <path d="M 110.31 406.26 C 120.2 415.33 134.67 419.58 139.66 424.17 C 148.08 426.24 155.24 433.21 170.63 438.81 C 147.85 423.54 130.37 416.2 110.31 406.26" fill="url(#shape_71_fill)" id="svg_71" data-parent-id="svg_32" />
+    <path d="M 196.84 259.31 C 203.18 264.19 196.2 266.21 195.83 269.43 C 193.14 273.52 202.84 271.49 207.81 271.86 C 210.51 267.08 212.62 261.42 210.09 261.32 C 214.89 258.17 198.46 259.26 196.84 259.31" fill="url(#shape_72_fill)" id="svg_72" data-parent-id="svg_11" />
+    <path d="M 192.23 448 C 195.15 454.96 200.32 453.35 201.57 455.51 C 217.89 462.78 233.86 472.87 254.65 481.21 C 234.64 468.39 215.68 460.5 192.23 448" fill="url(#shape_73_fill)" id="svg_73" data-parent-id="svg_32" />
+    <path d="M 57.73 113.56 C 56.57 121 70.33 120.18 80.7 120.92 C 86.52 110.66 61.87 112.41 57.73 113.56" fill="url(#shape_74_fill)" id="svg_74" data-parent-id="svg_4" />
+    <path d="M 307.5 289.35 C 302.3 293.1 313.99 300.64 313.26 307.47 C 323.63 310.46 315.85 286.45 307.5 289.35" fill="url(#shape_75_fill)" id="svg_75" data-parent-id="svg_33" />
+    <path d="M 288.03 258.41 C 285.92 261.04 290.69 275.29 291.61 279.48 C 304.08 276.14 294.5 258.19 288.03 258.41" fill="url(#shape_76_fill)" id="svg_76" data-parent-id="svg_33" />
+    <path d="M 353.61 440.01 C 347.6 447.7 348.58 449.13 352.64 448.59 C 360.16 444.34 369.61 452.65 380.83 450.04 C 369.7 446.35 358.38 446.84 353.61 440.01" fill="url(#shape_77_fill)" id="svg_77" data-parent-id="svg_31" />
+    <path d="M 72.98 212.34 C 75.7 222.23 69.27 224.51 81.8 222.92 C 83.52 216.47 86.39 207.21 72.98 212.34" fill="url(#shape_78_fill)" id="svg_78" data-parent-id="svg_4" />
+    <path d="M 147.97 95 Q 151.22 17.36 150.64 -23.27 Q 138.33 -9.97 147.97 95" fill="rgb(184, 172, 141)" opacity="1.0" id="svg_79" data-parent-id="svg_3" />
+    <path d="M -6.32 5.03 C 9.19 3.04 15.48 13.77 16.93 -4.26 C 9.56 -6.65 -5.47 -10.05 -6.32 5.03" fill="url(#shape_80_fill)" id="svg_80" data-parent-id="svg_2" />
+    <path d="M 253.01 325.53 Q 259.38 330.4 276.99 322.45 Q 272.65 314.22 253.01 325.53" fill="rgb(139, 130, 107)" opacity="0.91" id="svg_81" data-parent-id="svg_33" />
+    <path d="M 140.91 -1.97 Q 154.13 -2.72 176.33 0.86 Q 157.19 21.5 150.16 165.62 Q 143.92 13.72 140.91 -1.97" fill="rgb(98, 38, 0)" opacity="0.11" id="svg_82" data-parent-id="svg_3" />
+    <path d="M 184.43 318.7 Q 208.74 300.63 213.33 301.63 Q 206.28 295.66 184.43 318.7" fill="rgb(73, 68, 46)" opacity="0.99" id="svg_83" data-parent-id="svg_33" />
+    <path d="M 270.28 252.33 Q 270.45 263.27 278.85 264.22 Q 262.63 262.62 277.28 268.31 Q 282.45 260.15 270.28 252.33" fill="rgb(69, 64, 32)" opacity="0.72" id="svg_84" data-parent-id="svg_33" />
+    <path d="M 255.01 331.87 Q 256.48 343.42 280.3 325.47 Q 276.88 322.09 255.01 331.87" fill="rgb(143, 128, 108)" opacity="0.98" id="svg_85" data-parent-id="svg_33" />
+    <path d="M 299.8 403.41 Q 300.88 404.89 307.55 405.78 Q 302.08 408.72 299.93 424.55 Q 296.87 408.85 299.8 403.41" fill="rgb(116, 105, 97)" opacity="0.9" id="svg_86" data-parent-id="svg_16" />
+    <path d="M 283.53 261.41 Q 287.01 265.17 277.88 273.04 Q 294.14 266.73 283.53 261.41" fill="rgb(163, 140, 128)" opacity="0.82" id="svg_87" data-parent-id="svg_33" />
+    <path d="M 267.34 315.13 Q 261.8 301.26 227.7 335.56 Q 269.89 312.61 267.34 315.13" fill="rgb(136, 126, 103)" opacity="1.0" id="svg_88" data-parent-id="svg_33" />
+    <path d="M 352.8 300 Q 352.26 311.21 353.19 312.74 Q 356.49 322.19 350.81 322.46 Q 349.96 315.99 352.8 300" fill="rgb(107, 101, 92)" opacity="0.72" id="svg_89" data-parent-id="svg_33" />
+    <path d="M 301.68 355.38 Q 303.67 361.18 305.28 361.35 Q 296.38 363.07 288.95 360.03 Q 295.7 355.78 301.68 355.38" fill="rgb(129, 123, 103)" opacity="0.82" id="svg_90" data-parent-id="svg_33" />
+    <path d="M 284.64 8.05 Q 290.5 22.61 285.21 26.28 Q 289.4 36.64 283.07 78.46 Q 283.91 31.67 284.64 8.05" fill="rgb(197, 180, 151)" opacity="0.63" id="svg_91" data-parent-id="svg_3" />
+    <path d="M 465.71 503.57 Q 465.45 511.92 475.38 511.79 Q 484.39 514.51 495.6 511.26 Q 482.42 503.28 465.71 503.57" fill="rgb(33, 31, 37)" opacity="1.0" id="svg_92" data-parent-id="svg_31" />
+    <path d="M 326.17 442.74 Q 337.35 441.07 326.27 447.32 Q 325.37 459.14 314.66 469.12 Q 319.32 450.76 326.17 442.74" fill="rgb(35, 33, 36)" opacity="0.96" id="svg_93" data-parent-id="svg_31" />
+    <path d="M 87.41 210.7 Q 93.71 213.71 101.51 219.44 Q 91 224.28 82.38 223.03 Q 82.68 214.89 87.41 210.7" fill="rgb(139, 128, 101)" opacity="0.76" id="svg_94" data-parent-id="svg_4" />
+    <path d="M 500.4 467.54 Q 503.66 471.5 508.28 472.94 Q 511.73 475.07 528.54 474.91 Q 513.48 464.57 500.4 467.54" fill="rgb(35, 36, 37)" opacity="1.0" id="svg_95" data-parent-id="svg_31" />
+    <path d="M 286.16 270.68 Q 291.44 273.42 291.43 276.59 Q 289.32 273.52 284.16 279.68 Q 288.3 269.87 286.16 270.68" fill="rgb(164, 143, 138)" opacity="0.6" id="svg_96" data-parent-id="svg_33" />
+    <path d="M 239.16 299.25 Q 227.9 305.43 230.28 305.72 Q 227.1 307.06 214.45 323 Q 223.39 304.81 239.16 299.25" fill="rgb(78, 68, 45)" opacity="0.84" id="svg_97" data-parent-id="svg_33" />
+    <path d="M 319.65 321.71 Q 324.74 323.39 323.5 324.9 Q 324.37 326.33 319.71 326.38 Q 321.32 325.38 319.65 321.71" fill="rgb(98, 90, 88)" opacity="0.99" id="svg_98" data-parent-id="svg_33" />
+    <path d="M 329.24 471.91 Q 341.09 473.45 335.69 475.11 Q 332.3 480.61 328.05 492.94 Q 328.06 469.17 329.24 471.91" fill="rgb(37, 32, 37)" opacity="1.0" id="svg_99" data-parent-id="svg_31" />
+    <path d="M 398.7 263.72 Q 397.27 261.21 403.86 268.02 Q 403.78 265.85 402.31 260.09 Q 402.12 265.82 398.7 263.72" fill="rgb(181, 165, 140)" opacity="1.0" id="svg_100" data-parent-id="svg_33" />
+    <path d="M 272.57 298.3 Q 276.27 300 279.66 306.46 Q 286.6 313.44 276.56 306.51 Q 277.53 304.6 272.57 298.3" fill="rgb(67, 59, 43)" opacity="0.94" id="svg_101" data-parent-id="svg_33" />
+    <path d="M 266.79 315.37 Q 265.54 321.57 259.73 320.45 Q 256.61 324.05 245.96 327.26 Q 255.21 320.57 266.79 315.37" fill="rgb(71, 66, 39)" opacity="0.87" id="svg_102" data-parent-id="svg_33" />
+    <path d="M 95.65 117.63 Q 113.38 115.86 108.22 124.55 Q 103.69 123.02 90.17 122.13 Q 93.65 122.21 95.65 117.63" fill="rgb(120, 109, 80)" opacity="0.77" id="svg_103" data-parent-id="svg_4" />
+    <path d="M 160.64 431.28 Q 179.34 446.5 187.88 448.1 Q 197.2 454.52 189.75 443.59 Q 187.19 447.51 160.64 431.28" fill="rgb(89, 79, 71)" opacity="0.98" id="svg_104" data-parent-id="svg_32" />
+    <path d="M 312.47 288.03 Q 316.04 287.88 315.59 290.07 Q 321.86 301.88 313.25 290.24 Q 309.88 292.08 312.47 288.03" fill="rgb(56, 52, 18)" opacity="0.96" id="svg_105" data-parent-id="svg_33" />
+    <path d="M 271.36 331.6 Q 270.43 337.88 269.14 335.17 Q 268.95 338.23 262.42 339.72 Q 264.85 336.74 271.36 331.6" fill="rgb(95, 85, 64)" opacity="0.96" id="svg_106" data-parent-id="svg_8" />
+    <path d="M 167.1 228.08 Q 169.96 231.85 177.07 235.14 Q 182.78 251.99 170.55 258.14 Q 161.88 241.02 167.1 228.08" fill="rgb(153, 138, 109)" opacity="0.74" id="svg_107" data-parent-id="svg_3" />
+    <path d="M 394.82 429.83 Q 398.53 432.96 402.97 431.74 Q 402.86 432.11 417.72 436.69 Q 399.63 427.03 394.82 429.83" fill="rgb(39, 32, 34)" opacity="0.99" id="svg_108" data-parent-id="svg_31" />
+    <path d="M 198.44 281.03 Q 201.49 286.77 200.47 282.92 Q 203.47 284.95 202.29 279.77 Q 201.01 278.75 198.44 281.03" fill="rgb(171, 159, 134)" opacity="0.99" id="svg_109" data-parent-id="svg_11" />
+    <path d="M 294.72 346.72 Q 279.02 356.06 283.68 355.8 Q 280.86 355.32 276.91 362.76 Q 280.62 349.01 294.72 346.72" fill="rgb(92, 80, 60)" opacity="0.98" id="svg_110" data-parent-id="svg_8" />
+    <path d="M 358.08 479.59 Q 353.62 487.96 359.73 486.62 Q 365.7 483.66 368.85 482.07 Q 360.96 478.56 358.08 479.59" fill="rgb(36, 35, 36)" opacity="0.99" id="svg_111" data-parent-id="svg_31" />
+    <path d="M 102.46 377.86 Q 105.36 383.15 104.17 386.14 Q 105.2 389.95 103.03 401.69 Q 101.66 387.91 102.46 377.86" fill="rgb(53, 52, 55)" opacity="0.99" id="svg_112" data-parent-id="svg_5" />
+    <path d="M 337.36 308.93 Q 336.47 312.54 335.7 309.94 Q 335.62 312.4 337.97 314.76 Q 342.06 311.45 337.36 308.93" fill="rgb(79, 80, 62)" opacity="0.99" id="svg_113" data-parent-id="svg_33" />
+    <path d="M 84.03 140.1 Q 89.08 133.56 95.37 143.2 Q 88.88 147.23 87.34 152.66 Q 81.64 146.08 84.03 140.1" fill="rgb(152, 141, 113)" opacity="0.96" id="svg_114" data-parent-id="svg_4" />
+    <path d="M 341.93 314.28 Q 343.7 314.7 346.92 315.84 Q 344.88 314.62 346.57 313.89 Q 342.59 311.8 341.93 314.28" fill="rgb(109, 110, 99)" opacity="1" id="svg_115" data-parent-id="svg_33" />
+    <path d="M 510.78 489.48 Q 522.1 496.93 526.32 496.52 Q 527.18 497.38 532.2 496.36 Q 525.33 493.13 510.78 489.48" fill="rgb(37, 34, 36)" opacity="1" id="svg_116" data-parent-id="svg_31" />
+    <path d="M 396.06 452.62 Q 410.22 457.46 416.57 460.11 Q 419.31 460.61 428.17 460.78 Q 413.32 452.89 396.06 452.62" fill="rgb(41, 35, 35)" opacity="1" id="svg_117" data-parent-id="svg_31" />
+    <path d="M 273.18 424.29 Q 280.63 422.92 283.53 422 Q 287.09 421.64 290.84 421.06 Q 284.59 417.76 273.18 424.29" fill="rgb(79, 73, 73)" opacity="0.99" id="svg_118" data-parent-id="svg_32" />
+    <path d="M 381.46 450.22 Q 382.63 451.48 382.58 452.39 Q 379.97 454.59 376.1 454.2 Q 378.08 450.35 381.46 450.22" fill="rgb(35, 31, 27)" opacity="0.99" id="svg_119" data-parent-id="svg_31" />
+    <path d="M 441.63 450.63 Q 453.81 455.56 457.79 456.44 Q 454.99 453.41 470.15 459.38 Q 455.08 449.2 441.63 450.63" fill="rgb(39, 36, 34)" opacity="0.99" id="svg_120" data-parent-id="svg_31" />
+    <path d="M 289.83 335.93 Q 289.46 341.17 280.97 342 Q 289.22 343.45 293.61 341.06 Q 292.54 339.9 289.83 335.93" fill="rgb(85, 82, 57)" opacity="0.85" id="svg_121" data-parent-id="svg_33" />
+    <path d="M 325.12 338.69 Q 324.22 342.04 322.93 341.05 Q 324.94 341.15 327.81 341.14 Q 329.02 338.42 325.12 338.69" fill="rgb(64, 59, 57)" opacity="1" id="svg_122" data-parent-id="svg_33" />
+    <path d="M 389.11 435.07 Q 394.13 444.02 388.98 450.27 Q 387.59 454.14 384.09 455.65 Q 378.71 441.09 389.11 435.07" fill="rgb(48, 42, 45)" opacity="0.96" id="svg_123" data-parent-id="svg_31" />
+    <path d="M 233.43 281.46 Q 246.46 284.5 246.39 288.14 Q 240.92 285.36 256.34 283.74 Q 244.75 282.62 233.43 281.46" fill="rgb(90, 84, 54)" opacity="0.99" id="svg_124" data-parent-id="svg_33" />
+    <path d="M 152.26 142.18 Q 153.02 153.95 152.06 156.82 Q 153.28 160.47 152.08 175.28 Q 144.34 157.08 152.26 142.18" fill="rgb(168, 153, 121)" opacity="0.93" id="svg_125" data-parent-id="svg_3" />
+    <path d="M 368.41 481.26 Q 368.36 485.08 366.02 489.55 Q 368.57 489.75 373.83 486.15 Q 377.67 481.21 368.41 481.26" fill="rgb(33, 32, 34)" opacity="1" id="svg_126" data-parent-id="svg_31" />
+    <path d="M 471.27 221.3 C 462.02 230.44 449.08 247.83 448.89 252.66 C 478.9 277.94 502.92 308.92 527.69 329.6 C 547.44 343.96 563.07 362.39 582.63 375.98 C 600.82 389.75 623.61 398.67 653.39 404.44 C 661.54 399.23 672.73 385.92 687.63 376.52 C 691.86 336 691.86 292.73 684.17 250.01 C 636.26 249.24 624.02 213.31 549.49 210.42 C 540.53 212.32 480.47 212.15 471.27 221.3" fill="url(#shape_127_fill)" id="svg_127" data-tag="pillow" data-level="object" data-parent-id="svg_31" />
+    <path d="M 689.07 373.19 C 642.01 420.44 598.77 440.98 562.2 483.67 C 604.28 489.72 644.12 500.94 693.91 500.47 C 696.64 459.63 697.27 416.73 689.07 373.19" fill="rgb(36, 29, 37)" opacity="0.72" id="svg_128" data-tag="pillow" data-level="object" data-parent-id="svg_31" />
+    <path d="M 208.94 196.92 C 203.27 199.3 206.83 212.16 207.86 213.67 C 219.45 211.61 235.85 229.43 249.33 231.24 C 264.33 233.84 268.11 227.35 277.29 224.71 C 277.53 217.18 279.14 201.9 278.2 195.68 C 259.5 196.9 238.43 197.3 208.94 196.92" fill="url(#shape_129_fill)" id="svg_129" data-tag="sink" data-level="object" data-parent-id="svg_7" />
+    <path d="M 83.3 111.71 C 73.24 122.25 91.97 117.07 83.07 137.05 C 91.45 157.38 92.97 174.68 96.82 197.86 C 96.72 196.93 87.71 198.26 90.64 222.32 C 94.73 223.29 106.53 230.71 106.64 213.62 C 105.87 202.13 86.93 159.42 95.37 109.03 C 95.22 118.03 90.71 108.72 83.3 111.71" fill="url(#shape_130_fill)" id="svg_130" data-tag="wall lamp shower" data-level="object" data-parent-id="svg_4" />
+    <path d="M 501.59 222.69 C 525.78 250.64 514.68 291.85 532.87 331.53 C 540.75 342.47 552.11 345.94 561.88 352.81 C 555.91 337.65 538.25 320.49 544.75 300.32 C 560.07 301.32 575.51 305.36 585.97 313.86 C 601 311.96 615.19 314.31 619.6 301.43 C 614.46 281.72 597.15 291.56 568.09 293.58 C 596.8 275.41 593.16 273.16 572.97 266.44 C 548.67 259.21 561.1 279.06 552.38 277.43 C 531.77 264.98 547.87 256.18 555.47 258.1 C 534.8 235.47 520.13 227.91 501.59 222.69" fill="url(#shape_131_fill)" id="svg_131" data-parent-id="svg_127" />
+    <path d="M 96.48 260.71 C 81.52 263.73 70.47 263.04 60.65 262.87 C 60.49 291.66 61.94 319.65 63.68 353.06 C 76.29 341.35 102.83 344.31 117.02 337.76 C 118.63 330.91 120.65 315.76 118.91 307.9 C 106.68 300.23 103.65 300.18 96.88 285.09 C 95.46 274.18 89.67 270.18 96.48 260.71" fill="url(#shape_132_fill)" id="svg_132" data-parent-id="svg_41" />
+    <path d="M 61.45 227.94 C 58.37 234.63 59.81 254.86 59.83 264.27 C 92.23 263.11 128.53 257.92 162.82 256.49 C 158.65 258.01 165.54 226.06 157.52 225.4 C 130.21 228.68 95.34 227.86 61.45 227.94" fill="url(#shape_133_fill)" id="svg_133" data-parent-id="svg_41" />
+    <path d="M 336.34 365.34 C 312.88 402.28 291.05 433.24 258.51 462.9 C 248.88 477.11 266.48 486.07 281.68 507.74 C 299.3 454.61 340.71 407.99 336.34 365.34" fill="rgb(43, 38, 42)" opacity="0.6" id="svg_134" data-parent-id="svg_36" />
+    <path d="M 310.82 -6.56 C 298.89 103.79 311.29 154.91 307.22 269 C 325.66 194.39 317.49 85.97 323.11 -4.68 C 316.83 -7.15 310.37 -7.58 310.82 -6.56" fill="url(#shape_135_fill)" id="svg_135" data-parent-id="svg_39" />
+    <path d="M 537.31 237.65 C 557.44 258.84 591.23 269.13 621.8 293.72 C 631.27 268.77 602.88 266.85 598.22 245.51 C 591.85 244.6 583.64 248.84 573.56 251.81 C 582.45 242.85 590.87 244.91 594.97 237.25 C 574.15 229.18 556.3 235.62 537.31 237.65" fill="url(#shape_136_fill)" id="svg_136" data-parent-id="svg_127" />
+    <path d="M 539.66 313.48 C 545.26 330.16 569.44 311.99 590.83 334.75 C 594.1 342.61 600.13 354.75 619.78 353.65 C 606.43 332.1 589.8 322.31 576.91 303.73 C 565.45 300.36 553.58 311.28 539.66 313.48" fill="url(#shape_137_fill)" id="svg_137" data-parent-id="svg_127" />
+    <path d="M 631.61 323.24 C 634.95 339.04 643.51 347.01 644.6 373.72 C 661.48 372.32 664.29 376.51 682.48 380.94 C 685.18 345.59 686.57 334.73 682.76 326.73 C 671.73 320.79 658.05 324.71 631.61 323.24" fill="rgb(99, 90, 94)" opacity="0.43" id="svg_138" data-parent-id="svg_127" />
+    <path d="M 630.37 264.58 C 648.72 283.19 668.1 287.07 684.4 304.05 C 686.08 289.33 685.63 277.65 685.18 265.97 C 667.79 262.07 651.4 256.55 630.37 264.58" fill="url(#shape_139_fill)" id="svg_139" data-parent-id="svg_127" />
+    <path d="M 44.18 388.25 C 109.72 379.66 172.05 370.75 232.26 357.88 C 172.02 366.91 99.07 376.6 44.18 388.25" fill="url(#shape_140_fill)" id="svg_140" data-parent-id="svg_44" />
+    <path d="M 488.66 224.2 C 484.55 226.03 489.69 240.92 493.16 249.91 C 499.72 257.81 488.16 276.78 516.14 286.42 C 510.61 257.52 501.33 249.06 507.41 238.32 C 503.76 226.3 500.14 219.88 488.66 224.2" fill="url(#shape_141_fill)" id="svg_141" data-parent-id="svg_127" />
+    <path d="M 378.87 32.41 C 376.2 40.75 378.08 58.24 377.4 62.5 C 384.08 63.41 394.13 66.67 397.66 65.77 C 400.53 63.29 396.84 57.71 400.65 39.36 C 394.96 35.79 386.46 34.17 378.87 32.41" fill="url(#shape_142_fill)" id="svg_142" data-parent-id="svg_37" />
+    <path d="M 671.7 96.1 C 672.1 112.67 672.08 132.79 671.66 144.46 C 673.07 143.74 680.87 144.22 691.09 144.61 C 689.42 127 688.76 111 685.66 95.82 C 675.74 92.73 678.45 96.53 671.7 96.1" fill="rgb(168, 155, 144)" opacity="0.79" id="svg_143" data-parent-id="svg_35" />
+    <path d="M 357.29 298.23 C 345.36 303.35 360.91 312.32 372.63 318.91 C 370.18 309.7 380.41 313.74 383.15 299.69 C 381.45 295.91 372.53 305.22 362.61 293.85 C 353.6 293.11 360.71 298.83 357.29 298.23" fill="url(#shape_144_fill)" id="svg_144" data-parent-id="svg_47" />
+    <path d="M 392.05 289.04 C 379.32 296.74 382.42 310.11 369.29 317.54 C 386.1 322.79 391.69 311.61 404.8 303.93 C 403.89 296.8 392.99 294.46 392.05 289.04" fill="url(#shape_145_fill)" id="svg_145" data-parent-id="svg_36" />
+    <path d="M 416.73 245.63 C 405.87 262.97 422.74 249.1 450.98 256.67 C 444.88 248.21 437.58 239.55 432.26 237.19 C 418.58 235.44 421.61 250.16 416.73 245.63" fill="url(#shape_146_fill)" id="svg_146" data-parent-id="svg_36" />
+    <path d="M 62.56 356.14 C 76.53 353.02 122.3 349.2 118.32 337.83 C 95.93 344.02 55.84 344.37 62.56 356.14" fill="url(#shape_147_fill)" id="svg_147" data-parent-id="svg_41" />
+    <path d="M 333.51 44.29 C 335.51 44.71 335.98 45.69 336.21 46.66 C 334.58 86.97 335.17 127.53 332.78 174.34 C 330.67 126.83 334.52 85.77 333.51 44.29" fill="url(#shape_148_fill)" id="svg_148" data-parent-id="svg_39" />
+    <path d="M 276.56 171.1 C 288.07 158.92 285.38 175.96 288.05 158.04 C 285.62 145.85 289.24 122.66 280.24 130.29 C 274.24 126.96 277.77 141.24 276.56 171.1" fill="url(#shape_149_fill)" id="svg_149" data-parent-id="svg_39" />
+    <path d="M 292.34 102.52 C 290.82 104.94 288.81 122.43 290.14 128.22 C 293.95 128.14 299.05 128.72 302.1 127.09 C 308.49 107.44 296.07 109.53 304.28 98.46 C 299.69 96.51 292.17 100.76 292.34 102.52" fill="url(#shape_150_fill)" id="svg_150" data-parent-id="svg_49" />
+    <path d="M 98.42 198.1 C 88.4 199.57 92.9 208.65 89.42 210.24 C 89.95 223.45 90.85 225.74 106.42 222.35 C 103.84 225.37 112.65 196.38 98.42 198.1" fill="url(#shape_151_fill)" id="svg_151" data-parent-id="svg_130" />
+    <path d="M 348.55 272.27 C 337.56 278.48 359.22 293.07 367.08 290.09 C 365.82 282.27 375.28 276.16 372.5 277.02 C 368.78 271.2 349.19 268.58 348.55 272.27" fill="url(#shape_152_fill)" id="svg_152" data-parent-id="svg_47" />
+    <path d="M 448.82 254.3 C 464.66 239.01 475.24 248.51 473.41 218.53 C 465.17 226.72 445.28 248.47 448.82 254.3" fill="url(#shape_153_fill)" id="svg_153" data-parent-id="svg_127" />
+    <path d="M 384.44 289.7 C 384.48 276.79 392.23 269.71 390.32 259.71 C 382.9 261.05 373.8 295.78 384.44 289.7" fill="url(#shape_154_fill)" id="svg_154" data-parent-id="svg_47" />
+    <path d="M 672.17 -4.48 C 671.84 4.33 671.7 10.92 671.79 16.55 C 670.27 16.09 679.68 16.08 691.09 16.4 C 689.88 9.86 690.37 4.77 690.89 -0.5 C 678.67 -1.72 675.33 -3.67 672.17 -4.48" fill="rgb(172, 159, 150)" opacity="1.0" id="svg_155" data-parent-id="svg_35" />
+    <path d="M 246.16 235.54 C 243.87 248.81 245.19 264.78 245.11 273.32 C 254.75 268.7 240.08 255.65 252.47 242.89 C 248.44 243.43 245.27 241.26 246.16 235.54" fill="url(#shape_156_fill)" id="svg_156" data-parent-id="svg_45" />
+    <path d="M 80.12 116.97 C 78.88 123.83 89.97 121.3 93.42 122.64 C 99.41 108.12 82.59 108.79 80.12 116.97" fill="url(#shape_157_fill)" id="svg_157" data-parent-id="svg_130" />
+    <path d="M 193.8 268.8 C 193.06 269.4 196.1 272.09 198.59 267.95 C 175.32 274.7 152.13 275.83 128.64 274.76 C 151.34 273.7 174.05 272.12 193.8 268.8" fill="url(#shape_158_fill)" id="svg_158" data-parent-id="svg_46" />
+    <path d="M 370.8 296.32 C 382.34 293.81 374.24 285.17 373.75 276.21 C 368.62 276.86 362.47 292.38 370.8 296.32" fill="url(#shape_159_fill)" id="svg_159" data-parent-id="svg_47" />
+    <path d="M 288.07 40.07 C 289.98 41.23 300.42 38.92 301.52 41.39 C 305.7 42.39 303.26 30.48 303.69 30.22 C 293.01 33.22 285.11 31.38 288.07 40.07" fill="url(#shape_160_fill)" id="svg_160" data-parent-id="svg_55" />
+    <path d="M 237.09 107.05 C 259.24 103.36 274.94 100.67 294.65 96.92 C 277.66 97.22 261.34 101.2 237.09 107.05" fill="url(#shape_161_fill)" id="svg_161" data-parent-id="svg_50" />
+    <path d="M 450.5 259.71 Q 466.63 273.91 487.08 293.94 Q 471.16 262.72 450.5 259.71" fill="rgb(58, 49, 42)" opacity="0.8" id="svg_162" data-parent-id="svg_127" />
+    <path d="M 234.46 185.25 Q 246.81 186.13 255.56 190.45 Q 209.09 190.45 170.23 190.68 Q 206.68 185.07 234.46 185.25" fill="rgb(214, 197, 161)" opacity="1.0" id="svg_163" data-parent-id="svg_58" />
+    <path d="M 381.38 274.32 C 382.64 269.8 387.83 261.81 388.77 261.54 C 374.12 260.42 377.76 262.61 381.38 274.32" fill="url(#shape_164_fill)" id="svg_164" data-parent-id="svg_47" />
+    <path d="M 544.97 219.47 Q 553.06 228.34 547.15 228.48 Q 571.58 231.7 593.3 230.21 Q 567.66 217.32 544.97 219.47" fill="rgb(165, 150, 132)" opacity="0.96" id="svg_165" data-parent-id="svg_127" />
+    <path d="M 335.71 -8.35 Q 343.57 -0.02 340.74 7.33 Q 340.93 27.77 339.07 70.06 Q 330.14 30.4 335.71 -8.35" fill="rgb(164, 150, 132)" opacity="0.88" id="svg_166" data-parent-id="svg_37" />
+    <path d="M 374.36 285.52 C 384 286.76 375.26 282.16 381.26 277.99 C 371.72 272.98 375.63 281.57 374.36 285.52" fill="url(#shape_167_fill)" id="svg_167" data-parent-id="svg_47" />
+    <path d="M 456.85 261.21 Q 462.21 266.96 477.23 277.83 Q 473.86 251.34 456.85 261.21" fill="rgb(105, 95, 77)" opacity="0.68" id="svg_168" data-parent-id="svg_127" />
+    <path d="M 255.45 233.52 Q 252.29 257.08 253.65 274.88 Q 265.09 265.83 255.61 267.89 Q 256.19 251.27 255.45 233.52" fill="rgb(106, 96, 74)" opacity="0.87" id="svg_169" data-parent-id="svg_45" />
+    <path d="M 601.36 233.23 Q 609.6 243.37 611.44 243.72 Q 621.25 246.42 631.85 246.97 Q 621.33 238.33 601.36 233.23" fill="rgb(175, 160, 138)" opacity="0.99" id="svg_170" data-parent-id="svg_127" />
+    <path d="M 87.87 269.64 Q 96.9 278.72 142.62 272.19 Q 101.16 268.57 87.87 269.64" fill="rgb(148, 138, 115)" opacity="0.8" id="svg_171" data-parent-id="svg_46" />
+    <path d="M 188.19 116.26 Q 136.62 113.27 148.42 124.42 Q 157.92 121.55 188.19 116.26" fill="rgb(145, 132, 99)" opacity="0.92" id="svg_172" data-parent-id="svg_50" />
+    <path d="M 492.18 289.16 Q 509.18 328.66 515.84 324.3 Q 523.41 323.33 527.81 334.73 Q 527.28 304.63 492.18 289.16" fill="rgb(97, 85, 71)" opacity="0.64" id="svg_173" data-parent-id="svg_127" />
+    <path d="M 193.37 112.1 Q 193.46 113.75 206.45 110.42 Q 202.07 110.07 193.37 112.1" fill="rgb(126, 112, 77)" opacity="0.97" id="svg_174" data-parent-id="svg_50" />
+    <path d="M 470.21 246.13 Q 487.66 248.01 487.59 268.9 Q 490.03 278.25 489.49 289.55 Q 479.97 287.69 470.21 246.13" fill="rgb(173, 160, 138)" opacity="0.71" id="svg_175" data-parent-id="svg_127" />
+    <path d="M 352.99 287.04 Q 358.71 283.44 359.03 287.74 Q 362.86 288.27 361.04 295.35 Q 355.71 289.4 352.99 287.04" fill="rgb(43, 46, 25)" opacity="0.63" id="svg_176" data-parent-id="svg_47" />
+    <path d="M 290.05 24.83 Q 291.02 28.43 294.48 27.41 Q 304.15 27.89 305.61 22.44 Q 298.76 22.37 290.05 24.83" fill="rgb(217, 200, 170)" opacity="0.78" id="svg_177" data-parent-id="svg_55" />
+    <path d="M 288.67 330.28 Q 286.94 331.26 287.64 333.04 Q 283.91 332.46 273.58 334.72 Q 274.19 332.66 288.67 330.28" fill="rgb(62, 55, 36)" opacity="0.85" id="svg_178" data-parent-id="svg_57" />
+    <path d="M 370.5 324.42 Q 374.9 325.45 375.56 330.91 Q 370.97 339.69 360.83 334.88 Q 365.81 326.52 370.5 324.42" fill="rgb(59, 48, 45)" opacity="0.97" id="svg_179" data-parent-id="svg_36" />
+    <path d="M 292.44 8.97 Q 292.98 12.88 295.3 12.16 Q 306.54 18.1 305.11 11.43 Q 299.15 11.95 292.44 8.97" fill="rgb(222, 201, 175)" opacity="0.95" id="svg_180" data-parent-id="svg_55" />
+    <path d="M 294.1 301.39 Q 287.44 298.96 286.88 299.66 Q 284.73 300.65 294.1 301.39" fill="rgb(162, 144, 138)" opacity="0.92" id="svg_181" data-parent-id="svg_48" />
+    <path d="M 283.36 293.29 Q 278.07 295.53 285.55 297.42 Q 280.52 294.89 278.26 293.3 Q 277.95 288.14 283.36 293.29" fill="rgb(138, 121, 116)" opacity="0.99" id="svg_182" data-parent-id="svg_48" />
+    <path d="M 301.29 133.24 Q 304.38 131.37 304.22 135.81 Q 304.83 144.21 301.12 142.2 Q 301.31 136.62 301.29 133.24" fill="rgb(135, 120, 89)" opacity="0.98" id="svg_183" data-parent-id="svg_39" />
+    <path d="M 346.41 290.36 Q 346.95 297.84 342.48 302.2 Q 344.92 299.58 336.83 308.51 Q 342.58 296.26 346.41 290.36" fill="rgb(63, 62, 29)" opacity="0.47" id="svg_184" data-parent-id="svg_60" />
+    <path d="M 266.49 295.93 Q 270.5 300.59 272.96 303.72 Q 270.42 303.98 272.72 308.65 Q 270.49 304.98 266.49 295.93" fill="rgb(131, 120, 101)" opacity="0.98" id="svg_185" data-parent-id="svg_51" />
+    <path d="M 370.08 287.53 Q 364.94 290.09 369.1 293.36 Q 368.04 299.68 363.84 293.79 Q 358.73 290.3 370.08 287.53" fill="rgb(37, 45, 29)" opacity="0.73" id="svg_186" data-parent-id="svg_47" />
+    <path d="M 293.52 341.74 Q 300.45 351.67 292.46 346.67 Q 298.65 352.24 300.27 346.92 Q 300 342.77 293.52 341.74" fill="rgb(52, 52, 43)" opacity="1.0" id="svg_187" data-parent-id="svg_57" />
+    <path d="M 262.71 238.35 Q 270.92 238.93 266.64 238.41 Q 271.72 239.57 279.28 238.56 Q 273.16 237.09 262.71 238.35" fill="rgb(92, 79, 53)" opacity="0.97" id="svg_188" data-parent-id="svg_45" />
+    <path d="M 272.48 269.21 Q 278.18 269.41 278.18 269.47 Q 277 273.18 276.65 277.05 Q 273.15 273.19 272.48 269.21" fill="rgb(95, 78, 64)" opacity="1.0" id="svg_189" data-parent-id="svg_67" />
+    <path d="M 391.16 260.47 Q 395.87 259.28 392.42 264.26 Q 394.69 270.16 392.61 269.59 Q 389.19 264.98 391.16 260.47" fill="rgb(216, 186, 162)" opacity="0.72" id="svg_190" data-parent-id="svg_47" />
+    <path d="M 399.75 258.41 Q 394.7 258.69 394.59 268.56 Q 400.06 270.74 398.93 267.46 Q 392.59 267.69 399.75 258.41" fill="rgb(235, 204, 191)" opacity="0.61" id="svg_191" data-parent-id="svg_47" />
+    <path d="M 326.8 279.21 Q 325.7 280.63 325.16 279.96 Q 326.64 283.08 321.96 282.66 Q 320.12 279.12 326.8 279.21" fill="rgb(74, 70, 33)" opacity="1" id="svg_192" data-parent-id="svg_63" />
+    <path d="M 252.01 237.3 Q 257.57 238.17 257.08 237.99 Q 259.17 238.06 266.82 237.49 Q 257.3 236.61 252.01 237.3" fill="rgb(86, 74, 48)" opacity="1" id="svg_193" data-parent-id="svg_52" />
+    <path d="M 369.93 292.99 Q 372.19 299.92 369.83 300.04 Q 370.97 298.73 365.99 299.05 Q 368.37 298.86 369.93 292.99" fill="rgb(125, 126, 104)" opacity="1.0" id="svg_194" data-parent-id="svg_47" />
+    <path d="M 223.95 297.98 Q 230.28 295.79 234.06 297.59 Q 233.66 297.89 236.08 297.81 Q 233.67 293.43 223.95 297.98" fill="rgb(131, 131, 103)" opacity="0.99" id="svg_195" data-parent-id="svg_51" />
+    <path d="M 287.61 320.61 Q 297.89 316.44 300.1 317.44 Q 301.38 314.81 314.41 316.25 Q 301.26 311.2 287.61 320.61" fill="rgb(74, 78, 65)" opacity="0.99" id="svg_196" data-parent-id="svg_48" />
+    <path d="M 229.11 237.29 Q 237.12 236.58 235.5 237.03 Q 239.3 237.24 253.17 236.86 Q 239.34 234.88 229.11 237.29" fill="rgb(112, 97, 70)" opacity="0.97" id="svg_197" data-parent-id="svg_52" />
+    <path d="M 576.33 367.25 Q 582.19 366.06 593.25 374.84 Q 593.23 382.91 581.98 378.81 Q 578.31 379.7 576.33 367.25" fill="rgb(85, 76, 65)" opacity="0.74" id="svg_198" data-parent-id="svg_127" />
+    <path d="M 211.86 259.78 Q 212.4 264.58 211.52 264.91 Q 210.22 267.49 206.63 272.23 Q 207.79 265.55 211.86 259.78" fill="rgb(131, 117, 93)" opacity="0.9" id="svg_199" data-parent-id="svg_72" />
+    <path d="M 219.31 298.82 Q 214.02 303.53 220.91 302.01 Q 218.38 304.26 213.97 307.49 Q 215.12 300.27 219.31 298.82" fill="rgb(78, 73, 51)" opacity="1.0" id="svg_200" data-parent-id="svg_51" />
+    <path d="M 372.47 297.68 Q 375.7 301.21 376.52 298.66 Q 374.4 303.01 372.54 303.42 Q 372.72 299.13 372.47 297.68" fill="rgb(81, 81, 54)" opacity="1.0" id="svg_201" data-parent-id="svg_47" />
+    <path d="M 215.96 235.26 Q 220.54 236.36 220.88 235.83 Q 225.76 236.45 234.11 235.72 Q 223.41 234.17 215.96 235.26" fill="rgb(115, 99, 73)" opacity="0.99" id="svg_202" data-parent-id="svg_52" />
+    <path d="M 292.41 354.54 Q 291.46 356.37 296.07 357.02 Q 296.92 357.48 298.08 352.65 Q 293.94 353.36 292.41 354.54" fill="rgb(73, 68, 49)" opacity="0.99" id="svg_203" data-parent-id="svg_57" />
+    <path d="M 226.55 102.05 Q 230.07 105.34 231.09 109.13 Q 225.65 105.58 224.67 103.36 Q 225.25 104.94 226.55 102.05" fill="rgb(143, 132, 97)" opacity="0.99" id="svg_204" data-parent-id="svg_50" />
+    <path d="M 295.94 40.32 Q 299.6 39.87 298.55 40.54 Q 298.42 45.01 294.79 44.76 Q 293.21 39.43 295.94 40.32" fill="rgb(93, 79, 53)" opacity="0.98" id="svg_205" data-parent-id="svg_64" />
+    <path d="M 292 15.16 Q 291.54 17.62 290.7 19.87 Q 294.18 16.64 306.21 21.34 Q 294.57 11.62 292 15.16" fill="rgb(210, 190, 159)" opacity="0.97" id="svg_206" data-parent-id="svg_55" />
+    <path d="M 256.0 307.0 Q 258.0 308.0 260.0 309.0 Q 260.0 309.0 260.0 309.0 Q 258.0 308.0 256.0 307.0" fill="rgb(125, 113, 94)" opacity="1.0" id="svg_207" data-parent-id="svg_51" />
+    <path d="M 269.5 307.4 Q 271.24 309.25 270.96 309.59 Q 273.56 314.16 271.83 315.13 Q 270.4 311.37 269.5 307.4" fill="rgb(116, 117, 94)" opacity="1" id="svg_208" data-parent-id="svg_51" />
+    <path d="M 293.31 282.47 Q 289.63 286.74 296.74 288.9 Q 306.23 292.08 314.68 277.52 Q 301.58 273.66 293.31 282.47" fill="rgb(188, 173, 138)" opacity="0.91" id="svg_209" data-parent-id="svg_53" />
+    <path d="M 287.16 287.23 Q 287.71 285.51 290.72 286.8 Q 289.83 286.6 290.86 284.61 Q 286.49 281.93 287.16 287.23" fill="rgb(132, 122, 100)" opacity="0.93" id="svg_210" data-parent-id="svg_53" />
+    <path d="M 201.04 262.59 Q 201.93 263.81 200.11 265.82 Q 196.61 267.33 186.49 266.83 Q 195.96 260.66 201.04 262.59" fill="rgb(158, 138, 107)" opacity="0.77" id="svg_211" data-parent-id="svg_46" />
+    <path d="M 113.03 275.9 Q 130.43 277.34 132.99 275.39 Q 132.64 277.47 146.31 275.75 Q 131.5 273.21 113.03 275.9" fill="rgb(74, 68, 46)" opacity="0.86" id="svg_212" data-parent-id="svg_43" />
+    <path d="M 290.31 303.52 Q 289.21 306.01 293.13 307.48 Q 293.22 306.41 293.73 304.88 Q 291.96 304 290.31 303.52" fill="rgb(58, 51, 25)" opacity="1.0" id="svg_213" data-parent-id="svg_53" />
+    <path d="M 606.21 372.41 Q 611.35 378.88 616.04 377.64 Q 617.06 376.22 619.01 372.49 Q 613.14 370.24 606.21 372.41" fill="rgb(94, 82, 78)" opacity="0.99" id="svg_214" data-parent-id="svg_127" />
+    <path d="M 69.36 226.19 C 58.93 231.67 59.76 220.54 59.35 242.54 C 95.6 241.32 178.13 240.38 159.48 232.22 C 173.81 220.54 118.83 230.04 69.36 226.19" fill="url(#shape_215_fill)" id="svg_215" data-parent-id="svg_133" />
+    <path d="M 65.43 329.36 C 60.68 330.94 63.77 339.57 62.22 350.46 C 82.67 346.78 99.91 343.79 118.29 337.68 C 117.8 333.48 117.65 329.62 119.81 322.55 C 105.83 321.4 86.43 329.34 65.43 329.36" fill="url(#shape_216_fill)" id="svg_216" data-parent-id="svg_132" />
+    <path d="M 540.93 240.03 C 549.8 243.56 557.28 248.88 565.84 252.12 C 570.86 246.41 577.92 244.05 588.55 235.9 C 567.8 238.26 553.75 233.78 540.93 240.03" fill="url(#shape_217_fill)" id="svg_217" data-parent-id="svg_136" />
+    <path d="M 121.97 375.34 C 107.25 379.71 101.95 378.17 104.62 379.37 C 89.94 380.29 68.36 386.52 60 384.05 C 72 380.84 88.95 380.07 121.97 375.34" fill="rgb(192, 185, 165)" opacity="0.71" id="svg_218" data-parent-id="svg_140" />
+    <path d="M 91.74 379.28 Q 95.56 384.37 104.48 381.47 Q 92.93 381.97 91.74 379.28" fill="rgb(110, 101, 68)" opacity="0.57" id="svg_219" data-parent-id="svg_140" />
+    <path d="M 358.03 295.95 Q 359.89 298.17 358.33 299.92 Q 356.81 298.16 348.77 299.93 Q 349.85 295.98 358.03 295.95" fill="rgb(110, 99, 77)" opacity="1" id="svg_220" data-parent-id="svg_144" />
+    <path d="M 335.92 75.96 Q 339.63 78.97 337.92 83.99 Q 339.19 87.65 335.15 88.92 Q 334.57 83.34 335.92 75.96" fill="rgb(157, 144, 123)" opacity="0.98" id="svg_221" data-parent-id="svg_148" />
+    <path d="M 274.55 164.04 Q 280.18 165.46 282.68 166.16 Q 282.21 169.63 284.63 164.85 Q 282.41 162.33 274.55 164.04" fill="rgb(125, 111, 85)" opacity="0.91" id="svg_222" data-parent-id="svg_149" />
+    <path d="M 87.92 381.69 Q 87.97 380.22 91.89 381.8 Q 78.38 382.51 68.05 382.36 Q 77.52 382.62 87.92 381.69" fill="rgb(145, 133, 125)" opacity="0.88" id="svg_223" data-parent-id="svg_218" />
+    <path d="M 158.02 235.4 Q 158.35 235.45 162.06 235.75 Q 155.42 239.71 142 236.95 Q 152.64 237.53 158.02 235.4" fill="rgb(124, 109, 80)" opacity="0.97" id="svg_224" data-parent-id="svg_215" />
+  </g>
+</svg>
